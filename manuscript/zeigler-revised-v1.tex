@@ -1,0 +1,406 @@
+\documentclass[aps,pre,preprint,onecolumn]{revtex4-2}
+\usepackage{amsmath,amssymb,bm}
+\usepackage{physics}
+\usepackage{graphicx}
+\usepackage{multirow}
+\usepackage{hyperref}
+\usepackage{xcolor}
+
+\begin{document}
+\raggedbottom
+
+\title{Stability and Dynamics of the Cardiac Fibroblast Signaling Network}
+
+\author{Helia Moeini$^{1}$, Jeffrey J. Saucerman$^{2}$, and Yohannes Shiferaw$^{1}$}
+\affiliation{$^{1}$Department of Physics and Astronomy, California State University, Northridge, 18111 Nordhoff Street, Northridge, California 91330-8268, USA\\
+$^{2}$Department of Biomedical Engineering, University of Virginia, 415 Lane Road, Charlottesville, Virginia 22908, USA}
+
+\date{September 23, 2026}
+
+\begin{abstract}
+The Zeigler cardiac fibroblast signaling network is an experimentally grounded model of the pathways that drive cardiac fibrosis. It is not understood, however, what features of this network control the stability and dynamics near its physiological equilibrium state. Here we show that the leading eigenmode of the Jacobian identifies the feedback cycles that determine this stability.   Thus, although the network contains thousands of cycles, the strongest links localize onto four positive-feedback families organized around AngII/NOX/ROS, TGF-$\beta$/MMP, and ROS--MAPK--AP1 signaling, together with a stabilizing TIMP1/TIMP2 motif.    We further show that the Jacobian is strongly non-normal, so the same stable steady state supports transient cascades, in which a brief input at a single species spreads through the network and grows substantially before decaying. The species that initiate the largest cascades are not always those carrying the dominant feedback cycles. Long-time stability and transient amplification are therefore governed by distinct features of the network, both of which follow from the structure of the Jacobian. 
+
+\end{abstract}
+
+\maketitle
+
+\noindent\textbf{We develop a framework to identify the feedback circuits that control stability in large biological signaling networks. Applied to a 91-species cardiac fibroblast model, eigenvalue sensitivity analysis and an exact cycle decomposition reveal how specific regulatory links and directed feedback cycles govern the stability of the steady state. We also show that, despite a stable steady state, the network is strongly non-normal and can exhibit large transient signaling cascades after small perturbations. This framework provides experimentally testable predictions for complex signaling systems.}
+
+\section{Introduction}
+
+Cardiac fibrosis is a major driver of heart failure, arrhythmia, and sudden cardiac death. The cardiac fibroblast is the cell type responsible for this process: it senses injury and mechanical stress in the heart and directs the tissue's structural response to them. Because resident cardiac fibroblasts are distributed throughout the myocardial interstitium and continuously sense mechanical and chemical cues, they are poised to respond rapidly to tissue injury by coordinating matrix repair and inflammatory signaling. Following injury or sustained mechanical and neurohormonal stress, resident fibroblasts differentiate into myofibroblasts and deposit excess extracellular matrix, stiffening the myocardium and impairing both contraction and electrical conduction \cite{PorterTurner2009,Frangogiannis2019}. This response is initially beneficial: fibroblast activation and myofibroblast differentiation help preserve tissue integrity after injury by organizing and strengthening the extracellular matrix, but when the activating signals are prolonged or unresolved, the same programs can produce excessive fibrosis and adverse remodeling. This response is driven by a complex signaling network of interacting pathways. Understanding fibrosis therefore requires understanding how the structure of that network controls the stability and persistence of its signaling state.
+
+The network we analyze is the cardiac fibroblast signaling model of Zeigler et al.\ \cite{Zeigler2016}. This model was manually curated from 164 published experimental studies on cardiac fibroblast signaling, extracting direct molecular interactions to define the wiring of the network. The result is a consensus network spanning ten signaling pathways and eleven physiological or pathological inputs relevant to cardiac injury, comprising 91 species, including proteins, mRNAs, and cellular processes, connected by 142 reactions. The great majority of these reactions are supported primarily by evidence from cardiac fibroblasts, and each is backed by at least two independent studies. This wiring diagram was then converted into a dynamical model using a logic-based ordinary differential equation formalism, in which each species is a variable normalized between zero and one, each reaction is a saturating Hill function, and inputs that converge on a species are combined through AND or OR logic gates encoding whether the regulators act jointly or independently. The model was then validated against 82 input-output comparisons drawn from experimental studies, correctly matching 66 comparisons, corresponding to 80 percent accuracy.
+
+Feedback cycles are known to be necessary for instability in biological regulatory networks \cite{Thomas1994,Soule2006,FeliuWiuf2015}. What has been missing is a way to determine which are the most important feedback cycles in a complex signaling network. In this paper we show that the leading eigenmode of the Jacobian identifies the small set of cycles that control the stability of the fixed point. The eigenvalue with the largest real part determines the slowest decaying mode, while its left and right eigenvectors determine how perturbations excite that mode and how the response is expressed across the network. Combining the two eigenvectors with each Jacobian entry gives the sensitivity of the leading eigenvalue to an individual regulatory interaction. Applied to the Zeigler network, this procedure identifies four destabilizing positive-feedback families organized around AngII/ROS, TGF-$\beta$/MMP, and MAPK/AP1 signaling, together with a localized TIMP1/TIMP2 inhibitory brake. These cycles pinpoint the most important signaling structures that govern the stability of the system's operating point.
+
+The second result concerns the short-time response of the same fixed point. A directed signaling network generally has a nonsymmetric Jacobian, which can be non-normal but need not be. We find the Zeigler Jacobian to be strongly non-normal, so its nonorthogonal eigenmodes can combine to produce transient growth. A brief input applied to a single species spreads through the network and transiently amplifies, generating a transient cascade before the state returns to the same stable steady state. These cascades are how a locally stable signaling network responds to a physiological stimulus, and they provide a route by which sufficiently large perturbations could carry the system away from its operating point. Notably, the species that launch the broadest cascades are not simply those carrying the dominant feedback cycles. Thus, stability of the fixed point and transient amplification are controlled by different features of the same Jacobian, and the two analyses together give a fuller account of how instabilities arise in a complex signaling system.
+
+\section{Model and Theory}
+
+\subsection{The Zeigler signaling network}
+
+The state of the model is the vector of 91 species activities, and its wiring is the set of reactions among them. The wiring diagram is converted into a dynamical model using the Netflux formalism, following the normalized-Hill differential-equation framework introduced by Kraeutler et al. \cite{Kraeutler2010,Clark2025}, which represents signaling networks by logic-based ordinary differential equations built from normalized Hill activation and inhibition functions. Each species is assigned an equation of the form
+\begin{equation}
+\tau_i\,\frac{dy_i}{dt} = y_{\max,i}\,g_i(\mathbf y)-y_i,
+\label{eq:netflux}
+\end{equation}
+where $y_i\in[0,1]$ is the normalized activity of species $i$, $\tau_i$ is its relaxation time constant, $y_{\max,i}$ is its maximal activity, and $g_i(\mathbf y)$ is a combination of normalized Hill functions describing how the regulators of species $i$ drive its activation. The AND and OR operations are continuous, graded functions rather than Boolean on/off operations. Each regulatory input enters $g_i$ through a saturating Hill function of the regulator's own activity, and when a species has more than one regulator, these Hill functions are combined through continuous AND and OR logic gates, implemented as smoothed minimum and maximum operations: an AND gate requires all of a species' regulators to be active for full activation, while an OR gate allows any one regulator to drive activation on its own, so that $g_i$ faithfully encodes whether the regulators of $i$ act jointly or independently. No species appears among its own regulators, so $g_i$ is independent of $y_i$ and each species enters its own rate equation only through the linear decay term $-y_i/\tau_i$. The generated Netflux equations use hours, with time constants assigned according to the biological process represented: $\tau_i=0.1$ hours for rapid signaling and post-translational modifications, $\tau_i=1$ hour for transcription, and $\tau_i=10$ hours for translation. These values separate the species into three well-defined relaxation classes spanning two orders of magnitude.
+
+The network is directed: each link represents the influence of one species on the production rate of another, running from regulator to target. The original study reports a network of 91 species and 142 reactions \cite{Zeigler2016}. In this work, we use the currently distributed Netflux model specification \cite{NetfluxRepo}. The model contains 162 unique directed regulator-target links, eleven exogenous input terms, and seven species driven only by constant inputs that therefore have no incoming link from another species. Direct mutual regulation occurs only once: ERK and MEK1 regulate each other, forming the network’s only two-link cycle. The Netflux model specification is distributed as a spreadsheet listing each species, its relaxation time constant and maximal activity, and each reaction with its logic rule and Hill parameters. 
+
+\subsection{The Jacobian of the network}
+
+The dynamics of the network are governed by a system of ordinary differential equations, $\dot{\mathbf y}=f(\mathbf y)$, where $\mathbf y\in\mathbb R^{n}$, $n=91$, collects the normalized activity of every species in the model. A steady state $\mathbf y^{*}$ is a state at which the system is at rest, $f(\mathbf y^{*})=0$. The behavior of the network near this state is governed by the Jacobian matrix
+\begin{equation}
+J_{ij} = \left.\frac{\partial f_i}{\partial y_j}\right|_{\mathbf y^{*}} ,
+\end{equation}
+which is the central object of this study. Because regulation runs from regulator to target and is only rarely reciprocated, $\mathbf J$ is not symmetric. Writing $\mathbf y(t)=\mathbf y^{*}+\delta\mathbf y(t)$ for a state near the steady state, the linearized dynamics are
+\begin{equation}
+\dot{\delta\mathbf y} = \mathbf J\,\delta\mathbf y,
+\end{equation}
+which, for a diagonalizable Jacobian, can be solved exactly in terms of its eigenvalues and eigenvectors. Let $\lambda_k$ be the eigenvalues of $\mathbf J$, with right eigenvectors $\mathbf v_k$ satisfying $\mathbf J\mathbf v_k=\lambda_k\mathbf v_k$ and left eigenvectors $\mathbf w_k$ satisfying $\mathbf w_k^{\mathsf T}\mathbf J=\lambda_k\mathbf w_k^{\mathsf T}$, normalized so that $\mathbf w_k^{\mathsf T}\mathbf v_l=\delta_{kl}$. Any initial perturbation $\delta\mathbf y(0)$ can then be expanded in the basis of right eigenvectors,
+\begin{equation}
+\delta\mathbf y(0) = \sum_k \bigl(\mathbf w_k^{\mathsf T}\delta\mathbf y(0)\bigr)\,\mathbf v_k,
+\end{equation}
+so that the perturbation at later times is
+\begin{equation}
+\delta\mathbf y(t) = \sum_k \bigl(\mathbf w_k^{\mathsf T}\delta\mathbf y(0)\bigr)\, e^{\lambda_k t}\,\mathbf v_k.
+\label{eq:modalexpansion}
+\end{equation}
+Each mode $k$ therefore grows or decays as $e^{\lambda_k t}$: the left eigenvector $\mathbf w_k$ sets how strongly the initial perturbation excites that mode, and the right eigenvector $\mathbf v_k$ sets the shape of the resulting response. At a stable fixed point, the eigenvalue with the largest real part gives the slowest decaying mode and therefore characterizes the stability of the fixed point. The network components that matter most for this mode are encoded jointly in its left and right eigenvectors. The leading eigenvalue of the Zeigler Jacobian is numerically simple, which is the only spectral condition required for the leading-mode sensitivity analysis below.
+
+\subsection{Computing the Jacobian at the steady state}
+
+The steady state $\mathbf y^{*}$ was found by integrating the Zeigler ODE system forward in time from the all-zero initial condition provided with the model until the trajectory ceased to change to solver tolerance. We then compute $\mathbf J$ numerically at $\mathbf y^{*}$ by centered finite differences applied directly to $f$,
+\begin{equation}
+J_{ij} \approx \frac{f_i(\mathbf y^{*}+h_j\,\mathbf e_j)-f_i(\mathbf y^{*}-h_j\,\mathbf e_j)}{2h_j} ,
+\end{equation}
+where $\mathbf e_j$ is a vector that is one for species $j$ and zero for every other species, and $h_j=10^{-6}\max(1,|y_j^{*}|)$ is the finite-difference step for species $j$. Centered differences are used in place of one-sided differences because their truncation error is $O(h_j^{2})$ rather than $O(h_j)$.
+
+\subsection{The leading eigenvalue determines the stability of the network}
+
+Local asymptotic stability is determined by the leading eigenvalue $\lambda_1$, while its associated left and right eigenvectors identify the regulatory interactions that participate most strongly in the leading mode. Let $\mathbf{v}$ and $\mathbf{w}$ be the right and left eigenvectors of the leading mode, normalized biorthogonally:
+\begin{equation}
+\mathbf J\mathbf{v}=\lambda_1\mathbf{v}, \qquad \mathbf{w}^{\mathsf T}\mathbf J=\lambda_1\mathbf{w}^{\mathsf T}, \qquad \mathbf{w}^{\mathsf T}\mathbf{v}=1.
+\end{equation}
+Multiplying the right eigenvalue equation on the left by $\mathbf{w}^{\mathsf T}$ and using the normalization gives an exact expression for $\lambda_1$ as a sum over every entry of the Jacobian:
+\begin{equation}
+\lambda_1 = \mathbf{w}^{\mathsf T}\mathbf J\mathbf{v} = \sum_{i=1}^{n}\sum_{j=1}^{n} J_{ij}\,w_i v_j.
+\label{eq:linksum}
+\end{equation}
+We next ask how perturbations of the network change $\lambda_1$, following the eigenvalue-sensitivity framework used by Restrepo, Ott, and Hunt to characterize dynamical importance in networks \cite{restrepo2006characterizing}. To do this, we first ask how changing a single Jacobian entry modifies the leading eigenvalue. We perturb that entry by a small fraction $\epsilon$ of its own value,
+\begin{equation}
+J_{ij} \;\longrightarrow\; J_{ij} + \epsilon J_{ij}, \qquad |\epsilon|\ll 1,
+\end{equation}
+holding every other entry of the Jacobian fixed. The perturbation matrix is $\Delta \mathbf J = \epsilon J_{ij}\,\mathbf e_i\mathbf e_j^{\mathsf T}$. First-order perturbation theory gives the resulting shift in the eigenvalue as
+\begin{equation}
+\Delta\lambda_1 = \mathbf w^{\mathsf T}\,\Delta \mathbf J\,\mathbf v = \epsilon\, J_{ij}\,\bigl(\mathbf w^{\mathsf T}\mathbf e_i\bigr)\bigl(\mathbf e_j^{\mathsf T}\mathbf v\bigr) = \epsilon\, J_{ij} w_i v_j.
+\end{equation}
+Define
+\begin{equation}
+T_{ij} = J_{ij}\,w_i v_j,
+\label{eq:Tij}
+\end{equation}
+so that $\Delta\lambda_1 = \epsilon\, T_{ij}$. This is the same quantity that appears term by term in Eq.~\eqref{eq:linksum}, so $T_{ij}$ carries two meanings at once: it is the share of $\lambda_1$ attributable to a Jacobian entry, and it is the rate at which $\lambda_1$ moves when that entry is scaled. Ranking $T_{ij}$ therefore converts the leading eigenvectors into a ranked list of dynamically important links.
+
+For $i\ne j$, $T_{ij}$ measures how $\lambda_1$ changes when the regulatory interaction $j\to i$ is strengthened or weakened. These off-diagonal terms identify the network links between different species that move the leading eigenvalue, and their cycle expansion identifies the feedback loops that make those links important. The diagonal terms have a different interpretation: because no species appears among its own regulators, $J_{ii}=-1/\tau_i$ and $T_{ii}$ reflects the intrinsic relaxation of species $i$. These terms help set the timescale and numerical location of $\lambda_1$, but they do not transmit activity between species or define feedback architecture. The analysis below therefore focuses on off-diagonal links and the cycles that contain them; the role of relaxation timescales will be addressed in the discussion.   
+
+\subsection{Transient response and non-normality}
+\label{sec:nonnormalmethods}
+We now turn to the dynamics of the Zeigler network near the stable steady state. Its Jacobian is nonsymmetric, but asymmetry alone does not establish non-normality or transient amplification. Systems governed by non-normal Jacobians can amplify perturbations transiently even when every eigenvalue has negative real part and the steady state is locally stable \cite{Trefethen1993,FarrellIoannou1996,NeubertCaswell1997,Schmid2007}. We therefore test this possibility directly for the Zeigler Jacobian below. This transient amplification turns out to be an important property of the network, determining which species can launch a broad downstream response near the stable equilibrium point.
+
+To see the origin of this growth, consider the linearized dynamics $\dot{\delta\mathbf y}=\mathbf J\,\delta\mathbf y$ and measure the distance from the fixed point by $\|\delta\mathbf y\|^{2}=\delta\mathbf y^{\mathsf T}\delta\mathbf y$. Differentiating gives
+\begin{equation}
+\frac{1}{2}\frac{d}{dt}\|\delta\mathbf y\|^{2} =\delta\mathbf y^{\mathsf T}\,\frac{\mathbf J+\mathbf J^{\mathsf T}}{2}\,\delta\mathbf y.
+\label{eq:instantaneousgrowth}
+\end{equation}
+Whether the perturbation grows or shrinks at any instant depends on the matrix $\mathbf H=(\mathbf J+\mathbf J^{\mathsf T})/2$. For a normal Jacobian, the largest eigenvalue of $\mathbf H$ equals the largest real part of the eigenvalues of $\mathbf J$. For a non-normal Jacobian, the largest eigenvalue of $\mathbf H$ can instead exceed that asymptotic growth rate. Thus transient growth is possible when $\lambda_{\max}(\mathbf H)>0$ even if the leading eigenvalue of the Jacobian satisfies $\lambda_1<0$. For the Zeigler Jacobian, we evaluate this criterion in the Results. Note that the growth does not continue indefinitely because the perturbation evolves under $\mathbf J$, not under $\mathbf H$: the initially growing direction is rotated away by the dynamics, and the state eventually aligns with the slowest-decaying eigenvector of $\mathbf J$, where it decays at rate $\lambda_1$. The transient peak occurs between these two regimes. Thus, signaling cascades initiated near the equilibrium fixed point are effectively dictated by the non-normal structure of the Jacobian, and the network can amplify a perturbation over a finite interval even though its asymptotic modes are all decaying.
+
+\section{Results}
+\label{sec:results}
+
+\subsection{The leading eigenmode controls stability of the steady state}
+
+Figure~\ref{fig:spectrum} shows the spectrum of the Jacobian at the steady state. Every eigenvalue has a negative real part, establishing that this fixed point is locally stable. The eigenvalue closest to the imaginary axis is the real leading eigenvalue $\lambda_1=-0.0995\ \mathrm{h}^{-1}$. Because it has the largest real part, its associated mode decays more slowly than every other mode and therefore controls the long-time return to the steady state. The associated left and right eigenvectors identify how perturbations excite this slowest-decaying mode and how it is expressed across the network.
+
+\begin{figure}[ht]
+    \centering
+    \includegraphics[width=0.80\linewidth]{spectra.png}
+    \caption{Jacobian spectrum at the stable steady state reached from the standard initial condition. Black points are the nonleading eigenvalues. The red point is the leading eigenvalue $\lambda_1=-0.0995\ \mathrm{h}^{-1}$, which is closest to the imaginary axis and therefore gives the slowest-decaying mode.}
+    \label{fig:spectrum}
+\end{figure}
+
+We next identify the regulatory links that control this mode. We rank the individual off-diagonal links by their effect on $\lambda_1$, given by $T_{ij}=J_{ij}\,w_i v_j$ with $i\ne j$ and evaluated from the leading left and right eigenvectors at the steady state. The sign of $T_{ij}$ is important: links with $T_{ij}>0$ are destabilizing, since increasing their strength moves $\lambda_1$ to the right, while links with $T_{ij}<0$ are stabilizing. Thus, the magnitude and sign of $T_{ij}$ quantify how strongly each link can change the local stability of the fixed point. We therefore rank off-diagonal links by the signed value of $T_{ij}$. Figure~\ref{fig:signedlinks} shows the 15 largest destabilizing links and the 6 largest stabilizing links in the network. The single largest contribution comes from NOX $\to$ ROS, followed by TGFB $\to$ TGFB1R.
+
+\begin{figure}[ht]
+    \centering
+    \includegraphics[width=0.92\linewidth]{ranked_signed_links_combined_Tij.png}
+    \caption{Largest signed off-diagonal link contributions $T_{ij}$ on a common scale, shown in units of $10^{-4}$. The figure shows the top 15 destabilizing links and the top 6 stabilizing links. Destabilizing links with $T_{ij}>0$ are shown first, with red bars extending to the right. Stabilizing links with $T_{ij}<0$ are shown below them, with blue bars extending to the left.}
+    \label{fig:signedlinks}
+\end{figure}
+
+Figure~\ref{fig:keylinksnetwork} places these links, together with the nodes they connect, back onto the network. They are concentrated in a compact signaling region containing the AngII/ROS pathway, the TGF-$\beta$ pathway, the ROS--JNK--AP1--ET1--ETAR branch, and the stabilizing TIMP pathway. The AngII/ROS pathway forms a self-contained feedback loop that also feeds forward into TGF-$\beta$ signaling, while the ET1/ETAR branch closes a separate return loop from ROS through JNK and AP1 back to ROS. Together these routes account for nearly all of the largest destabilizing links, including the two highest-ranked interactions. The TIMP pathway supplies the strongest stabilizing links, acting on this same signaling region from the opposite direction.
+
+\begin{figure}[ht]
+    \centering
+    \includegraphics[width=0.98\linewidth]{key_links_network_revised_v1.pdf}
+    \caption{Network view of the top signed link contributions. The highlighted links are selected from the $T_{ij}$ ranking: the top 15 destabilizing links and the 6 strongest stabilizing links. Their colors and endpoint shapes indicate the local Jacobian sign at the fixed point. Purple arrows have $J_{ij}>0$, meaning that a small increase in species $j$ increases the rate of change of species $i$ (local activation). Teal links with flat ends have $J_{ij}<0$ and indicate local inhibition. Additional nonzero Jacobian links among the displayed nodes are shown in gray, with the same endpoint conventions. These colors describe activation and inhibition; the red and blue colors in Fig.~\ref{fig:signedlinks} describe destabilizing and stabilizing contributions through the sign of $T_{ij}$. An activating interaction can have either effect on stability, depending on its role in the feedback network. The drawing is arranged by signaling module to emphasize the feedback routes among the selected nodes.}
+    \label{fig:keylinksnetwork}
+\end{figure}
+
+\subsection{Cycle decomposition of the leading links}
+\label{sec:noxroscycles}
+
+The ranking of biochemical reactions identifies $\mathrm{NOX}\to\mathrm{ROS}$ as the largest destabilizing interaction in the Zeigler network, followed by $\mathrm{TGFB}\to\mathrm{TGFB1R}$. The central question is why these reactions are so important. To answer it we rely on a link decomposition based on classical results in graph theory \cite{Coates1959,Chen1976}: for any off-diagonal link $j\to i$, the contribution $T_{ij}=J_{ij}w_i v_j$ can be written as a sum over the simple directed cycles that contain that link. A detailed derivation is given in Appendix~\ref{app:cycledecomp}; the result is
+\begin{equation}
+T_{ij}=J_{ij}w_i v_j
+= \sum_{\substack{C\ {\rm simple}\\ C\ni(j\to i)}}
+A(C),
+\qquad
+A(C)=\frac{G(C)D_C}{\Delta},
+\label{eq:Tijcycles}
+\end{equation}
+where the cycle gain is
+\begin{equation}
+G(C)=\prod_{(j\to i)\in C}J_{ij},
+\label{eq:cyclegain}
+\end{equation}
+with the product taken over the directed edges of $C$, and
+\begin{equation}
+D_C=\det\!\left[(\lambda_1 \mathbf I-\mathbf J)_{V\setminus V(C)}\right],
+\qquad
+\Delta=\prod_{m\ne 1}(\lambda_1-\lambda_m)
+\label{eq:DCDelta}
+\end{equation}
+Here, $V$ is the set of all vertices (species) in the network, $V(C)$ is the set of vertices visited by cycle $C$, and $V\setminus V(C)$ contains all vertices outside that cycle. Thus $D_C$ is the determinant of the principal submatrix obtained after the vertices of $C$ are removed, evaluated at $\lambda_1$, while $\Delta$ is the product of the nonleading eigenvalue gaps. Here $C$ ranges over simple directed cycles, meaning that no vertex is visited more than once before the cycle closes, and the condition $C\ni(j\to i)$ fixes the link being analyzed, so each cycle crossing that link contributes exactly once to $T_{ij}$, regardless of the cycle's length.
+
+The utility of this expansion is that it decomposes $T_{ij}$ into a sum of terms, one for each unique simple cycle crossing that link, so the contribution of every such cycle to the stability of the network can be directly compared. Numerically, simple directed cycles were enumerated from the nonzero off-diagonal entries of the Jacobian. The graph was first decomposed into strongly connected components using Tarjan's depth-first-search algorithm, and simple cycles were then enumerated within each component using a Johnson-style elementary-cycle search, with no length cutoff \cite{Tarjan1972,Johnson1975}. Duplicate cycles were removed by fixing a unique starting vertex convention, yielding 2,487 unique simple directed cycles. For a given link $j\to i$, the complete cycle list was filtered to retain only cycles containing that link, and these cycles were sorted by $|A(C)|$. The determinant $D_C$ was evaluated as the determinant of the principal submatrix $(\lambda_1 \mathbf I-\mathbf J)_{V\setminus V(C)}$ using dense double-precision LU factorization, and $\Delta$ was computed from the product of the nonleading eigenvalue gaps. 
+
+Applying this to $\mathrm{NOX}\to\mathrm{ROS}$, the largest term is the AngII/AT1R--NOX--ROS--p38--AGT feedback loop,
+\begin{equation}
+\mathrm{AngII}\to\mathrm{AT1R}\to\mathrm{NOX}\to\mathrm{ROS}
+\to\mathrm{p38}\to\mathrm{AGT}\to\mathrm{AngII},
+\label{eq:c1cycle}
+\end{equation}
+which alone contributes 45.1 percent of $T_{\mathrm{ROS},\mathrm{NOX}}$ (Fig.~\ref{fig:noxroscycles}). This single cycle also accounts for several of the other highest-ranked links in Fig.~\ref{fig:signedlinks}, including $\mathrm{p38}\to\mathrm{AGT}$, $\mathrm{AngII}\to\mathrm{AT1R}$, $\mathrm{AGT}\to\mathrm{AngII}$, and $\mathrm{ROS}\to\mathrm{p38}$. The top link in the network is therefore important not simply because many cycles pass through it, but because it sits inside one dominant feedback loop. The other positive cycle contributions $A(C)$ in Eq.~\eqref{eq:Tijcycles}, shown in Fig.~\ref{fig:noxroscycles}, arise from cycles that connect this loop to TGF-$\beta$/TGFB1R and MMP remodeling. The largest negative cycle contributions pass through the AP1--TIMP--MMP branch that opposes it.
+
+\begin{figure}[ht]
+    \centering
+    \includegraphics[width=0.95\linewidth]{nox_ros_cycle_contributions.png}
+    \caption{Largest simple-cycle contributions to $T_{\mathrm{ROS},\mathrm{NOX}}$ for the link $\mathrm{NOX}\to\mathrm{ROS}$. Bars show each cycle's signed contribution as a percentage of the total $T_{\mathrm{ROS},\mathrm{NOX}}$. Positive bars destabilize the steady state; negative bars stabilize it. The largest single cycle is the AngII/AT1R--NOX--ROS--p38--AGT feedback loop, contributing about 45 percent of the total.}
+    \label{fig:noxroscycles}
+\end{figure}
+
+The second-ranked destabilizing link, $\mathrm{TGFB}\to\mathrm{TGFB1R}$, illustrates a different pattern. No single cycle accounts for most of its contribution: the largest term contributes 16.3 percent of $T_{\mathrm{TGFB1R},\mathrm{TGFB}}$. The next five terms contribute 11.7, 9.9, 9.7, 9.0, and 7.8 percent, so together the six largest cycles account for about 65 percent of $T_{\mathrm{TGFB1R},\mathrm{TGFB}}$ (Fig.~\ref{fig:tgfbcycles}). The importance of this link is therefore still localized, but onto a small family of comparably weighted cycles rather than onto one dominant loop. Some of these cycles return through the NOX--ROS/MMP corridor, while others pass through TGFB1R signaling via PI3K/Akt/NF-$\kappa$B or through TRAF/ASK1/MAPK signaling. NOX$\to$ROS is dominated by one feedback cycle, while TGFB$\to$TGFB1R is dominated by several. In both cases, a handful of feedback routes, rather than the full set of cycles through the link, account for essentially all of its contribution to $\lambda_1$.
+
+\begin{figure}[ht]
+    \centering
+    \includegraphics[width=0.95\linewidth]{tgfb_tgfb1r_cycle_contributions.png}
+    \caption{Largest simple-cycle contributions to $T_{\mathrm{TGFB1R},\mathrm{TGFB}}$ for the link $\mathrm{TGFB}\to\mathrm{TGFB1R}$. Bars show each cycle's signed contribution as a percentage of the total $T_{\mathrm{TGFB1R},\mathrm{TGFB}}$. In contrast to $\mathrm{NOX}\to\mathrm{ROS}$, this link is not dominated by one cycle; several positive cycles make comparable contributions.}
+    \label{fig:tgfbcycles}
+\end{figure}
+
+\subsection{The dominant negative-feedback links}
+\label{sec:negativelinks}
+
+The same link-level decomposition identifies where the strongest stabilizing interactions are located. The six strongest stabilizing links in Fig.~\ref{fig:signedlinks} are not spread over unrelated inhibitory reactions; the four largest form a single compact motif,
+\begin{equation}
+\mathrm{AP1}\to\mathrm{TIMP1},\qquad
+\mathrm{TIMP1}\dashv\mathrm{MMP9},\qquad
+\mathrm{TIMP2}\dashv\mathrm{MMP9},\qquad
+\mathrm{AP1}\to\mathrm{TIMP2},
+\label{eq:timpbranch}
+\end{equation}
+with all four links contributing comparably. This localizes the network's stabilizing feedback on a single TIMP-mediated branch that interrupts the MMP9-dependent return to TGF-$\beta$.
+
+Because TIMP1 and TIMP2 play parallel roles in the network, their links are governed by the same three cycles, differing only in which TIMP is used. The largest of these cycles routes ROS back to AP1 through JNK before passing through TIMP1 and MMP9 inhibition and returning via TGF-$\beta$ signaling, and it alone accounts for about 37 percent of the link total. A second, comparably structured cycle follows the same route with ERK in place of JNK and contributes about 31 percent, while a third returns more directly, entering from the TGF-$\beta$ receptor and passing through the TRAF/ASK1/MKK4/JNK arm before reaching AP1 and the TIMP branch, contributing about 22 percent. Together these three cycles account for roughly 90 percent of the stabilizing contribution of the TIMP1 branch. The same three cycles, with TIMP2 substituted for TIMP1, govern the TIMP2 branch with essentially the same three percentages, so the two branches act as nearly degenerate copies of a single negative feedback mechanism.
+
+The sign structure behind this mechanism is simple. AP1 activates TIMP1 and TIMP2, but TIMP1 and TIMP2 inhibit MMP9, so each of the dominant cycles contains exactly one inhibitory TIMP-to-MMP9 edge, which makes the cycle gain $G(C)$ negative. By Eq.~(\ref{eq:Tijcycles}) the sign of a cycle's contribution is the sign of $G(C)$ times the sign of the complementary determinant $D_C$; for each of these cycles $D_C>0$, so the negative gain carries through to a negative $A(C)$ and the cycle is stabilizing. The strongest stabilizing links therefore arise from a TIMP-mediated interruption of the ROS--MAPK--AP1--MMP--TGF-$\beta$ signaling route through inhibition of MMP9.
+
+\subsection{The strongest links localize to four positive-feedback cycle families}
+\label{sec:cyclefamilies}
+
+The analyses above identify the strongest individual links and the cycles that explain representative destabilizing and stabilizing links. We now combine these results into a single localization test. We rank the off-diagonal biochemical reactions by their absolute contributions $|T_{ij}|$ to the leading eigenvalue and retain the 20 largest. Since the stabilizing TIMP links are about an order of magnitude smaller than the leading destabilizing links, this unsigned ranking is dominated by destabilizing interactions. For each of these links we identify the simple cycle crossing that link with the largest $|A(C)|$. Two dominant cycles are assigned to the same family when their node sets overlap by at least 75 percent of the smaller cycle. This rule groups small route variants while keeping distinct feedback routes separate.
+
+The 20 largest links collapse onto exactly four positive-feedback cycle families, labeled C1--C4 in Fig.~\ref{fig:cyclefamilies} and summarized in Table~\ref{tab:cyclefamilies}. C1 contains 8 of the top 20 links, C2 contains 6, C3 contains 5, and C4 contains 1. Thus 19 of the 20 largest links belong to the first three families, and the first two families alone account for 14 of the 20. These counts are assignments based on the single cycle with the largest $|A(C)|$ for each link; the representative cycle listed for a family need not contain every link assigned to that family, and the same link can lie on representative cycles from more than one family. These 20 links account for 70.8 percent of the total absolute off-diagonal contribution, $\sum_{i\ne j}|T_{ij}|$, showing that the cycle families capture most of the link-level dynamical sensitivity.
+
+\begin{figure}[ht]
+    \centering
+    \includegraphics[width=0.95\linewidth]{top20_abs_Tij_cycle_localization.png}
+    \caption{The 20 largest links ranked by $|T_{ij}|$, colored by the dominant cycle family associated with each link. Each link is assigned to the simple cycle crossing that link with the largest $|A(C)|$. Dominant cycles with at least 75 percent node-set overlap are grouped into the same family. The 20 strongest links localize to four positive-feedback cycle families rather than spreading across the full network.}
+    \label{fig:cyclefamilies}
+\end{figure}
+
+\begin{table}
+\caption{Dominant cycle families associated with the 20 largest $|T_{ij}|$ links. The first two families account for 14 of the 20 links. Link counts refer to assignment by the largest $|A(C)|$ contribution for each link; the listed cycle is a representative of its family and is not required to contain every assigned link.}
+\label{tab:cyclefamilies}
+\begin{ruledtabular}
+\renewcommand{\arraystretch}{1.35}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{ccp{0.64\linewidth}}
+Family & Links in top 20 & Representative cycle \\
+\hline
+C1 & 8 & AngII $\to$ AT1R $\to$ NOX $\to$ ROS $\to$ p38 $\to$ AGT $\to$ AngII \\
+C2 & 6 & NOX $\to$ ROS $\to$ p38 $\to$ NFKB $\to$ proMMP14 $\to$ MMP14 $\to$ MMP2 $\to$ TGFB $\to$ TGFB1R $\to$ NOX \\
+C3 & 5 & ROS $\to$ JNK $\to$ AP1 $\to$ ET1 $\to$ ETAR $\to$ ROS \\
+C4 & 1 & NOX $\to$ ROS $\to$ JNK $\to$ AP1 $\to$ latentTGFB $\to$ TGFB $\to$ TGFB1R $\to$ NOX \\
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+
+This result resolves the main structural claim of the paper. The four cycle families C1--C4 are all positive-feedback, destabilizing routes. C1 lies on the AngII/ROS pathway, C2 closes through the TGF-$\beta$/MMP return pathway, C3 closes through the explicit ROS $\to$ JNK $\to$ AP1 $\to$ ET1 $\to$ ETAR $\to$ ROS loop, and C4 closes through a latent-TGF-$\beta$/TGFB1R return pathway. The TIMP1/TIMP2 branch is not counted among these four families; it is a separate stabilizing brake. Thus the dominant destabilizing links localize around four positive cycle families involving AngII/ROS, TGF-$\beta$/MMP, ET1/ETAR, and latent-TGF-$\beta$ return routes, while the strongest negative feedback is localized in the TIMP motif.
+
+\subsection{Transient cascades near the stable steady state}
+\label{sec:perturbationresponse}
+
+The eigenvalue and cycle analyses above identify the feedback architecture that controls asymptotic stability, but they do not determine whether a perturbation initially grows or decays. As shown in Methods, the symmetric matrix $\mathbf H$ determines the instantaneous growth of a perturbation. Let $h_1$ denote its leading eigenvalue, which is the largest possible instantaneous growth rate. Comparing $h_1$ with the leading eigenvalue $\lambda_1$ of $\mathbf J$ therefore tests for transient amplification at an asymptotically stable fixed point. For the Zeigler Jacobian, $h_1=1.976\ \mathrm{h}^{-1}$, whereas $\lambda_1=-0.0995\ \mathrm{h}^{-1}$. Thus, there are perturbation directions that initially grow even though every eigenmode ultimately decays; $h_1$ is roughly twenty times the magnitude of the asymptotic decay rate. The Zeigler network therefore has a strongly non-normal transient response.
+
+We now ask which species, when briefly perturbed near the stable steady state, recruit the broadest and most persistent downstream response. We perturbed one species at a time in the full nonlinear model, beginning at $\mathbf y^*$, by applying a short current
+\begin{equation}
+\dot{\mathbf y}=f(\mathbf y)+A\mathbf e_i, \qquad 0\le t\le T,
+\label{eq:bolus}
+\end{equation}
+followed by unforced evolution, with $A=0.10\ \mathrm{h}^{-1}$ and $T=0.20$ hours throughout. Because all $y_i$ are rescaled to the common activity range $[0,1]$, this amplitude applies the same normalized forcing to every species, at 10 percent of its activity range per hour. For a pulse applied to source $i$, we monitored the post-release deviation $d_j(t)=|y_j(t)-y_j^*|$ of every downstream species $j\ne i$. A species was classified as a persistent responder if $d_j(t)\ge\theta$ on at least one uninterrupted post-release interval of duration $0.10$ hours or longer, with $\theta=0.002$. The cascade breadth is the number of downstream species meeting this criterion, so each responder is counted once irrespective of the duration of its response. To quantify coordinated persistence, we counted at each post-release time the number of downstream species for which $d_j(t)\ge\theta$ and defined the cascade lifetime as the longest uninterrupted interval over which at least three downstream species were simultaneously above threshold. Thus breadth measures how broadly the input spreads, whereas lifetime measures how long a multicomponent response persists after the pulse has ended. The threshold $\theta=0.002$ is 0.2 percent of the normalized activity range and is far above the numerical integration tolerances, while remaining small relative to the pulse-induced deviations; we also checked that the conclusions are robust to the choice of $\theta$.
+
+Figure~\ref{fig:pulseexamples} illustrates the response to a TGFB pulse. TGFB rises during the gray pulse interval and then relaxes after the current is removed. In contrast, NOX, ROS, p38, JNK, and NFKB respond after a delay and reach their maxima after the TGFB pulse has ended, and the induced signals subsequently decay to the same steady state. A small, localized perturbation can therefore recruit a transient multicomponent signaling response which eventually decays to zero. This behavior is counterintuitive because, for a normal stable Jacobian, the total deviation from equilibrium would decay monotonically once the pulse is removed. Here, non-normal coupling allows an initially small deviation to spread and grow before the system ultimately returns to the same stable fixed point. The Zeigler network is notable because this effect is especially strong.
+
+\begin{figure}[ht]
+    \centering
+    \includegraphics[width=0.95\linewidth]{perturbation_examples.png}
+    \caption{Full nonlinear response to a short TGFB pulse over five hours. A current of amplitude $A=0.10$ was applied to TGFB for the first $0.20$ hours, and the gray interval in (A) marks the pulse. (A) Deviations from the stable steady state. The downstream NOX, ROS, p38, JNK, and NFKB responses rise after the pulse is turned off and subsequently decay. (B) Projection of the same trajectory onto the NOX--ROS deviation plane, for which the origin is the stable fixed point. The red curve makes a large excursion after the TGFB pulse is turned off at $0.20$ hours before returning toward the origin; arrowheads indicate its direction.}
+    \label{fig:pulseexamples}
+\end{figure}
+
+The complete one-node screen shows that this behavior is highly selective (Fig.~\ref{fig:transientrankingcomparison}). The broadest cascades are induced by TGFB, ET1, AngII, IL1, and TNFa, and ranking instead by cascade lifetime gives ET1, TGFB, IL1, AngII, and IL6. The two rankings overlap almost entirely, identifying a compact group of inputs that produce broad, longer-lasting transient cascades. The leading values span a relatively narrow range, indicating that these inputs are comparably effective at initiating strong transient cascades rather than sharply separated by rank. Repeating the screen at $A=0.05$ and $A=0.20$ changes the absolute response sizes but preserves these leading inputs, so the result is not specific to a single pulse amplitude. The same leading group is retained when the response threshold is varied around $\theta=0.002$.
+
+The same selectivity is already present in the linearized dynamics. Here, time is measured from an instantaneous initial perturbation at $t=0$, after which the system evolves without forcing. We evaluate the response at a common observation time of $t=0.5$ hours after this perturbation, distinct from the nonlinear pulse duration $T=0.20$ hours. We chose this observation time because the nonlinear time courses in Fig.~\ref{fig:pulseexamples} show that the transient rise and subsequent decay occur on approximately this timescale. We directly integrated the linearized system of equations
+\begin{equation}
+\dot{\delta\mathbf y}=\mathbf J\,\delta\mathbf y
+\label{eq:linearizedpulse}
+\end{equation}
+for each of the 91 coordinate initial conditions $\delta\mathbf y(0)=\mathbf e_i$, and ranked the total deviation norm $\|\delta\mathbf y(0.5)\|$ at that observation time. This common time does not necessarily coincide with the peak response of each species. Because each $\mathbf e_i$ has unit norm, the initial perturbations are already normalized, and the ranking is unchanged for any sufficiently small common amplitude. Figure~\ref{fig:transientrankingcomparison} directly compares the nonlinear and linearized rankings for the same fifteen species, selected and ordered by nonlinear cascade lifetime. Although the measures have different units, their ten highest-ranked species coincide; the leading entries in the linearized screen have final norms greater than one, indicating net transient amplification over this interval. The agreement with the nonlinear screen shows that the linearized dynamics capture which upstream species are most effective at launching distributed signaling cascades near the fixed point. Extending the comparison beyond the first ten species shows that this display cutoff does not separate important from unimportant responses. NP, ranked eleventh by nonlinear cascade lifetime, sustains a multicomponent cascade for 1.18 hours and has a linearized deviation norm of 0.93 at 0.5 hours. The next four species, MKK4, ROS, TGFB1R, and AT1R, have shorter but nonzero cascade lifetimes of 0.20--0.23 hours and linearized deviation norms of 0.08--0.19. Species outside the first ten can therefore produce appreciable responses, and their importance depends on the response measure and timescale considered.
+
+\begin{figure}[ht]
+    \centering
+    \includegraphics[width=\linewidth]{transient_cascade_rankings_comparison_revised_v1.png}
+    \caption{Comparison of full nonlinear and linearized one-node transient responses. The fifteen species with the longest nonlinear cascade durations are displayed in descending duration from top to bottom in all panels; ties are resolved by the integrated number of downstream responders over time. The first ten are not an importance cutoff, and the additional five reveal responses beyond that group. (A) The number of post-pulse downstream responders in the full nonlinear model. (B) The duration of the multicomponent transient cascade in the full nonlinear model. (C) The deviation norm measured 0.5 hours after an instantaneous unit coordinate perturbation at $t=0$ in the linearized model, with unforced evolution thereafter; the vertical line marks the unit initial norm. The nonlinear and linearized measures have distinct units and perturbation protocols, but their shared leading species show that linearized transient amplification captures the source selectivity of the full nonlinear response.}
+    \label{fig:transientrankingcomparison}
+\end{figure}
+
+\section{Discussion}
+\label{sec:discussion}
+
+\subsection{Stability is organized by feedback cycles}
+
+The main result of this study is that the leading eigenmode of the Jacobian identifies the feedback cycles that control the degree of local stability in the cardiac fibroblast signaling network. The leading eigenvalue sets the slowest asymptotic decay rate and thus quantifies the degree of local stability of the fixed point, while the associated left and right eigenvectors identify which regulatory interactions participate most strongly in that mode. Through $T_{ij}=J_{ij}w_i v_j$, these eigenvectors convert the Jacobian into a ranked list of dynamical link sensitivities, and the exact cycle expansion identifies the closed feedback routes responsible for each large link contribution. The original study had already recognized ROS and the TGF-$\beta$ receptor as influential, context-dependent regulators and had implicated TGF-$\beta$-linked autocrine signaling involving ET1 in fibroblast differentiation and fibrosis \cite{Zeigler2016}. Building on those functional observations, our analysis identifies their roles in local recovery: they occupy high-contribution feedback cycles that shift the leading eigenvalue and thereby alter the asymptotic decay rate.
+
+The cycle analysis shows that the leading links are concentrated in a small subset of the network's possible feedback routes. The network contains 2,487 simple directed cycles, yet the 20 largest $|T_{ij}|$ values localize to only four positive-feedback families. These 20 links account for about 70 percent of the total absolute off-diagonal link sensitivity. The dominant C1 family is the AngII--AT1R--NOX--ROS--p38--AGT loop, and its importance is especially sharply localized: this single cycle contributes 45.1 percent of the sensitivity of NOX $\to$ ROS, the highest-ranked destabilizing link. The second-ranked link, TGFB $\to$ TGFB1R, is carried less by one loop than by a small group of related TGF-$\beta$/MMP, PI3K/Akt/NF-$\kappa$B, and TRAF/ASK1/MAPK return routes. C3 and C4 add ROS--JNK--AP1--ET1--ETAR and latent-TGF-$\beta$ return pathways. The leading mode is therefore not spread uniformly over the network's thousands of cycles; it is concentrated on a compact set of mutually reinforcing destabilizing routes.
+
+The same analysis isolates the principal stabilizing architecture. The strongest negative $T_{ij}$ values form a TIMP1/TIMP2 motif in which AP1 activates the TIMPs and the TIMPs inhibit MMP9. The dominant cycles through this branch each contain one inhibitory edge and therefore oppose the MMP9-dependent return to TGF-$\beta$. This motif is distinct from the four positive-feedback families but acts directly on the same signaling core. The resulting picture is a competition between a small set of positive cycles organized around AngII/ROS, TGF-$\beta$/MMP, and MAPK/AP1 signaling and a localized TIMP-mediated brake, an organization consistent with experimental evidence for AngII-driven ROS production, ROS-dependent MAPK signaling, coupled TGF-$\beta$/MMP remodeling, and TIMP regulation of signaling \cite{Cheng2003,Sano2001,Rosenkranz2004,Frangogiannis2019,Yu2000,Etoh2004,Ma2017,Zhou2025}.
+
+\subsection{Comparison with node knockdown and network topology}
+
+Zeigler et al. \cite{Zeigler2016} assessed the influence of each node by completely knocking it down, one at a time, and measuring changes in the steady-state activities of the other nodes. To determine whether a node's position in the network could predict these changes, they also examined several measures of network topology, including betweenness centrality. This measure quantifies how often a node lies on the shortest paths connecting other pairs of nodes: a node with high betweenness occupies many of these connecting routes and might therefore be expected to influence many other nodes. The knockdown analysis identified TGF-$\beta$, TGF-$\beta$ receptor, and AngII among the most influential nodes, but betweenness predicted their influence only partly. TGF-$\beta$ receptor had both high betweenness and high influence, whereas TGF-$\beta$ and AngII had low betweenness despite their large knockdown effects. Conversely, smad3 had high betweenness but substantially lower influence. Although betweenness was the best topological predictor of overall influence, its correlation with influence was only moderate, showing that a node's position on shortest paths did not reliably determine the effect of its knockdown.
+
+The present analysis addresses the dynamics of the full system near its fixed point, where the Jacobian describes the response to small disturbances in node activity. It therefore does not directly assess the effects of complete node knockdown. Knockdown is a finite perturbation of the nonlinear system. It changes the governing equations and generally leads to a different steady state, potentially far from the original fixed point. The Jacobian evaluated at the original fixed point cannot by itself predict this new state. However, it is notable that our analysis also captures the importance of nodes identified as influential in the earlier knockdown study. The TGFB $\to$ TGFB1R link is the second-ranked destabilizing link in our feedback analysis, and AngII ranks highly as an initiator of transient cascades in the non-normal system. These findings identify specific roles for these influential nodes in controlling local stability and transient responses. How those roles relate to the steady-state changes produced by complete knockdown remains unclear. Further work is required to understand how network topology governs these nonlinear changes.
+
+\subsection{Transient amplification near the stable fixed point}
+
+The eigenmode analysis describes the asymptotic stability of the fixed point, with the leading eigenvalue setting the slowest decay rate. Our eigenvalue perturbation analysis therefore identifies how interactions between species control this asymptotic decay rate. However, the dynamics near the fixed point can be rich and are not governed solely by the eigenvalues of the Jacobian. Eigenvectors and their relative orientations also determine how disturbances evolve before asymptotic decay dominates. The Zeigler Jacobian is non-normal, and our analysis shows that small disturbances can grow substantially over a finite interval even though every eigenmode ultimately decays. Its leading eigenvalue therefore characterizes long-time recovery but does not fully describe the transient response. In the signaling network this transient growth appears as a distributed, transient cascade: activity introduced at one species is transmitted to its neighbors, continues to increase downstream after the input has been removed, and only then returns to the stable steady state. The effect is strong here, with the largest eigenvalue of the symmetric part exceeding the asymptotic decay rate by a factor of roughly twenty. Cascades of this kind are how a locally stable signaling network responds to a physiological stimulus, and a sufficiently large perturbation could carry the system away from its operating point even where no loss of local stability is involved. Non-normal transient behavior has also been studied in ecological systems, directed networks, and chemical reaction networks \cite{NeubertCaswell1997,Asllani2018,Nicolaou2020,Duan2022}; to our knowledge, its dynamical consequences have not previously been examined in a signaling network of this kind. Once such excursions leave the linear neighborhood, they may engage nonlinear feedback to trigger longer-lived myofibroblast activation. Brief fluctuations in pro-fibrotic cytokines could thereby initiate the matrix-producing wound-repair program required after injury, whereas failure of this activation to resolve may contribute to fibrosis \cite{Frangogiannis2019}.
+
+An important consequence is that a species need not be prominent in the leading asymptotic eigenmode to be an effective cascade initiator.  IL1 provides a clear example. It is not part of the dominant feedback cycles identified by the link and cycle analysis, and therefore makes a relatively small contribution to the stability of the fixed point. Nevertheless, IL1 strongly stimulates IL1RI and, through this neighboring signaling branch, recruits NFKB, ASK1, the MKK/JNK pathway, and other downstream components. A perturbation of IL1 can therefore spread transiently by entering network regions that are themselves connected to the important feedback architecture. This mechanism differs from that of TGFB, ET1, and AngII, which are both effective cascade initiators and members of the key feedback cycles, so that their responses directly excite the structure governing the network's stability. Transient cascade initiation can thus proceed either by indirect upstream access to the feedback core, as for IL1, or by direct excitation of the core itself.
+
+\subsection{Relaxation and feedback play distinct roles}
+
+The diagonal terms of the Jacobian are important, but they play a different role from the off-diagonal regulatory links. In the Zeigler equations no species appears among its own regulators, so the diagonal entries are fixed by the linear relaxation terms, $J_{ii}=-1/\tau_i$. These terms can make large contributions to $\lambda_1$ because they set the intrinsic decay rates of the species and therefore help determine the timescale and numerical location of the leading eigenvalue. They do not, however, define feedback architecture. A diagonal term describes how rapidly a species relaxes back toward the activity specified by its regulators; it does not describe how activity is transmitted to another species or returned through a closed loop. The leading eigenvalue is $\lambda_1=-0.0995\ \mathrm{h}^{-1}$, corresponding to a decay time $1/|\lambda_1|\approx10.05$ hours, close to the intrinsic 10-hour translation timescale. The slight shift toward zero relative to the bare translation relaxation rate $-1/10=-0.1\ \mathrm{h}^{-1}$ reflects the influence of the network's off-diagonal regulatory structure and feedback cycles on the collective mode.
+
+This distinction is clearest in a network with no feedback cycles. In an acyclic feed-forward network, the species can be ordered so that the Jacobian is triangular and its eigenvalues are simply the diagonal entries, $-1/\tau_i$. Since all relaxation times are positive, every mode decays. The diagonal terms therefore set the relaxation times and can strongly influence the numerical value of $\lambda_1$, but they cannot by themselves provide the closed amplification needed for an instability. That mechanism must arise from off-diagonal feedback cycles, which is why identifying the specific cycles that carry the leading mode is necessary to understand the stability of the network.
+
+\subsection{General applicability to signaling networks}
+Many signaling networks in the cell are directed, so our main findings should apply more generally. Directed links close the feedback cycles that are the only route to instability in a network whose species do not regulate themselves. Such networks can also have non-normal Jacobians and transient amplification, but neither property follows from directedness alone and must be assessed for the Jacobian at the fixed point of interest. Non-normality is not a peculiarity of the Zeigler model; it has been found to be widespread in directed networks \cite{Asllani2018,Duan2022}. Many comparable models have been built in the same logic-based formalism, including networks for cardiomyocyte hypertrophy, macrophage activation, apoptosis, and mechano-signaling \cite{Clark2025}. Our analysis applies to these directly, and offers a general method to identify the few feedback cycles that control stability. Where a model is strongly non-normal, it can support transient amplification that may be central to its function: a cell must mount a large coordinated response to a stimulus and then return to rest.
+
+
+\section*{Funding}
+
+This work was supported by the National Institute of General Medical Sciences (Award Number: 1R16GM153647 to YS), the National Science Foundation (Award Number: 2320846 to YS), and the National Institutes of Health (Awards HL176700 and HL172417 to J.J.S.). We thank the Kavli Institute for Theoretical Physics (KITP) for its hospitality during the initiation of this work; the visit was supported in part by NSF Grant No.~PHY-2309135 to KITP and the Gordon and Betty Moore Foundation Grant No.~2019.02. The funders had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript.
+
+\section*{Data Availability Statement}
+
+The data that support the findings of this study are available from the corresponding author upon request.
+
+\appendix
+\section{Derivation of the Link-Cycle Decomposition}
+\label{app:cycledecomp}
+
+Here we derive Eq.~(\ref{eq:Tijcycles}) and fix the notation used in the cycle expansion. Bold uppercase symbols denote matrices, while subscripts denote matrix entries. The Jacobian $\mathbf J$ is an $n\times n$ matrix, $\mathbf I$ is the $n\times n$ identity matrix, and
+\begin{equation}
+\mathbf M(\lambda)=\lambda \mathbf I-\mathbf J,
+\qquad
+p(\lambda)=\det \mathbf M(\lambda).
+\end{equation}
+Thus $\mathbf M(\lambda)$ is the characteristic matrix of the linearized system. As verified numerically, $\lambda_1$ is a simple eigenvalue, so $p(\lambda_1)=0$ and
+\begin{equation}
+p'(\lambda_1)=\prod_{m\ne 1}(\lambda_1-\lambda_m)\equiv \Delta.
+\end{equation}
+Here the prime denotes differentiation with respect to the scalar argument $\lambda$, evaluated at $\lambda=\lambda_1$. Because $M_{ij}=\lambda\delta_{ij}-J_{ij}$, differentiation of the determinant gives
+\begin{equation}
+\frac{\partial p}{\partial J_{ij}}
+=-\operatorname{adj}(\lambda \mathbf I-\mathbf J)_{ji},
+\end{equation}
+where $\operatorname{adj}$ denotes the adjugate matrix. For any square matrix $\mathbf A$, $\operatorname{adj}(\mathbf A)$ is the transpose of the cofactor matrix and is defined by
+\begin{equation}
+\mathbf A\,\operatorname{adj}(\mathbf A)=\operatorname{adj}(\mathbf A)\,\mathbf A=\det(\mathbf A)\mathbf I.
+\end{equation}
+Equivalently, the entry $\operatorname{adj}(\mathbf A)_{ji}$ is the cofactor obtained by deleting row $i$ and column $j$ of $\mathbf A$, including the sign $(-1)^{i+j}$. This is the object that appears when differentiating a determinant with respect to the matrix entry $A_{ij}$.
+
+Implicit differentiation of $p(\lambda_1,\mathbf J)=0$ therefore gives
+\begin{equation}
+\frac{\partial \lambda_1}{\partial J_{ij}}
+=
+\frac{\operatorname{adj}(\lambda_1 \mathbf I-\mathbf J)_{ji}}{\Delta}.
+\end{equation}
+For a simple eigenvalue, the adjugate at the eigenvalue is the rank-one eigenprojector multiplied by the product of nonzero eigenvalue gaps,
+\begin{equation}
+\operatorname{adj}(\lambda_1 \mathbf I-\mathbf J)=\Delta\,\mathbf v\mathbf w^{\mathsf T},
+\end{equation}
+with $\mathbf w^{\mathsf T}\mathbf v=1$. Thus
+\begin{equation}
+\frac{\partial \lambda_1}{\partial J_{ij}}=w_i v_j,
+\qquad
+T_{ij}=J_{ij}\frac{\partial \lambda_1}{\partial J_{ij}}=J_{ij}w_i v_j.
+\end{equation}
+
+It remains to express the adjugate entry as a sum over feedback cycles. The Coates determinant expansion represents $\det(\lambda \mathbf I-\mathbf J)$ as a sum over collections of mutually vertex-disjoint directed cycles in the graph of $\mathbf J$. Each selected cycle contributes the product of the Jacobian entries around that cycle, while the vertices not included in the selected cycles contribute through the determinant of the remaining principal submatrix \cite{Coates1959,Chen1976}. This is the determinant version of the same signal-flow-graph idea behind Mason's path formula \cite{Mason1953,Chen1976}.
+
+For the present problem we need a path version rather than only a determinant. The entry $\operatorname{adj}(\lambda \mathbf I-\mathbf J)_{ji}$ is the numerator of the linear transfer from node $i$ to node $j$ in the matrix inverse $\mathbf M(\lambda)^{-1}$, since
+\begin{equation}
+\left[\mathbf M(\lambda)^{-1}\right]_{ji}
+=
+\frac{\operatorname{adj}(\lambda \mathbf I-\mathbf J)_{ji}}{\det(\lambda \mathbf I-\mathbf J)}
+\end{equation}
+away from eigenvalues. The Coates/Mason path formula expands this numerator as a sum over self-avoiding directed paths from $i$ to $j$, together with any additional directed cycles that are vertex-disjoint from that path. Multiplying by the fixed link $J_{ij}$ closes each such path into a simple directed cycle $C$ that contains the link $j\to i$. The remaining disjoint cycles outside $C$ are precisely the terms collected in the complementary determinant $D_C$. Evaluating at $\lambda=\lambda_1$ gives
+\begin{equation}
+J_{ij}\operatorname{adj}(\lambda_1 \mathbf I-\mathbf J)_{ji}
+=
+\sum_{\substack{C\ {\rm simple}\\ C\ni(j\to i)}}G(C)D_C,
+\end{equation}
+where $G(C)$ is the cycle gain defined in Eq.~\eqref{eq:cyclegain}, and
+\begin{equation}
+D_C=\det\!\left[(\lambda_1 \mathbf I-\mathbf J)_{V\setminus V(C)}\right].
+\end{equation}
+Dividing by $\Delta$ yields
+\begin{equation}
+T_{ij}
+=
+\sum_{\substack{C\ {\rm simple}\\ C\ni(j\to i)}}
+\frac{G(C)D_C}{\Delta},
+\end{equation}
+which is Eq.~(\ref{eq:Tijcycles}). The condition $C\ni(j\to i)$ fixes the link being decomposed, so each simple cycle crossing that link contributes once.
+
+\bibliographystyle{apsrev4-2}
+\bibliography{zeigler-references}
+
+\end{document}
+
+

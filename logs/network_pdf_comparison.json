@@ -1,0 +1,6 @@
+{
+  "same_shape": true,
+  "identical_pixels": false,
+  "mean_absolute_pixel_difference": 3.858292352276749e-09,
+  "fraction_pixels_different": 9.838646202282565e-07
+}

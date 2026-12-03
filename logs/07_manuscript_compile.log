@@ -1,0 +1,1188 @@
+perl: warning: Setting locale failed.
+perl: warning: Please check that your locale settings:
+	LC_ALL = "C.UTF-8",
+	LC_CTYPE = "C.UTF-8",
+	LC_NUMERIC = (unset),
+	LC_COLLATE = (unset),
+	LC_TIME = (unset),
+	LC_MONETARY = (unset),
+	LANG = "C.UTF-8"
+    are supported and installed on your system.
+perl: warning: Falling back to the system default locale ("English_American Samoa.1252").
+Initial Win CP for (console input, console output, system): (CP437, CP65001, CP1252)
+I changed them all to CP1252
+Rc files read (in order):
+  NONE
+Latexmk: This is Latexmk, John Collins, 9 March 2026. Version 4.88.
+No existing .aux file, so I'll make a simple one, and require run of *latex.
+Latexmk: applying rule 'pdflatex'...
+Rule 'pdflatex':  Reasons for rerun
+Category 'other':
+  Rerun of 'pdflatex' forced or previously required:
+    Reason or flag: 'Initial setup'
+
+------------
+Run number 1 of rule 'pdflatex'
+------------
+------------
+Running 'pdflatex  -interaction=nonstopmode -halt-on-error -recorder  "zeigler-revised-v1.tex"'
+------------
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex.fmt)
+ restricted \write18 enabled.
+entering extended mode
+(zeigler-revised-v1.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-12-24>
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/revtex\revtex4-2.cls
+Document Class: revtex4-2 2022/06/05 4.2f (https://journals.aps.org/revtex/ for
+ documentation)
+ltxutil[2022/06/05 4.2f utilities package (portions licensed from W. E. Baxter 
+web at superscript.com)]
+ltxfront[2022/06/05 4.2f frontmatter package (AO,DPC,MD)]
+ltxgrid[2022/06/05 4.2f page grid package (portions licensed from W. E. Baxter 
+web at superscript.com)]
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/revtex\aps4-2.rtx)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/revtex\aps12pt4-2.rtx)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/textcase\textcase.sty)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/natbib\natbib.sty)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/revtex\revsymb4-2.sty))
+ (C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsmath.sty
+For additional information on amsmath, use the `?' option.
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amstext.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.sty))
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.sty)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.sty))
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amssymb.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amsfonts.sty))
+ (C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/tools\bm.sty)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/physics\physics.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/l3packages/xparse\xpars
+e.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/l3kernel\expl3.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pdf
+tex.def))))
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphics.c
+fg)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\pdftex.def
+)))
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/multirow\multirow.sty)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.sty
+)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefine
+keys.sty)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfescape.s
+ty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmds
+.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.s
+ty)))
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/hycolor\hycolor.sty)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\nameref.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.sty)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\gettit
+lestring.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.sty
+))
+
+Package nameref Warning: The definition of \label has changed! 
+(nameref)                Check your packages! 
+(nameref)                Replacing it with the kernel definition on input line 
+149.
+
+) (C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty
+)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringenc.s
+ty) (C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def
+) (C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intcalc.sty
+) (C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.def)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigintcalc
+.sty)))
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hpdftex.def
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\rerunfil
+echeck.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter\uniquec
+ounter.sty)))
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\xcolor.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color.cfg)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathcolor.ltx)
+) (zeigler-revised-v1.aux)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mk
+ii
+[Loading MPS to PDF converter (version 2006.09.02).]
+)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-b
+ase.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.c
+fg)) (C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd)
+[1{C:/Users/yshif/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}]
+
+Package natbib Warning: Citation `PorterTurner2009' on page 2 undefined on inpu
+t line 31.
+
+
+Package natbib Warning: Citation `Frangogiannis2019' on page 2 undefined on inp
+ut line 31.
+
+[2]
+
+Package natbib Warning: Citation `Zeigler2016' on page 3 undefined on input lin
+e 33.
+
+
+Package natbib Warning: Citation `Thomas1994' on page 3 undefined on input line
+ 35.
+
+
+Package natbib Warning: Citation `Soule2006' on page 3 undefined on input line 
+35.
+
+
+Package natbib Warning: Citation `FeliuWiuf2015' on page 3 undefined on input l
+ine 35.
+
+[3]
+
+Package natbib Warning: Citation `Kraeutler2010' on page 4 undefined on input l
+ine 43.
+
+
+Package natbib Warning: Citation `Clark2025' on page 4 undefined on input line 
+43.
+
+[4]
+
+Package natbib Warning: Citation `Zeigler2016' on page 5 undefined on input lin
+e 50.
+
+
+Package natbib Warning: Citation `NetfluxRepo' on page 5 undefined on input lin
+e 50.
+
+[5] [6]
+
+Package natbib Warning: Citation `restrepo2006characterizing' on page 7 undefin
+ed on input line 92.
+
+
+LaTeX Warning: Reference `eq:linksum' on page 7 undefined on input line 105.
+
+[7]
+
+Package natbib Warning: Citation `Trefethen1993' on page 8 undefined on input l
+ine 111.
+
+
+Package natbib Warning: Citation `FarrellIoannou1996' on page 8 undefined on in
+put line 111.
+
+
+Package natbib Warning: Citation `NeubertCaswell1997' on page 8 undefined on in
+put line 111.
+
+
+Package natbib Warning: Citation `Schmid2007' on page 8 undefined on input line
+ 111.
+
+
+LaTeX Warning: Reference `fig:spectrum' on page 8 undefined on input line 125.
+
+[8]
+
+LaTeX Warning: Reference `fig:signedlinks' on page 9 undefined on input line 13
+4.
+
+[9 <./spectra.png>]
+
+LaTeX Warning: Reference `fig:keylinksnetwork' on page 10 undefined on input li
+ne 143.
+
+[10 <./ranked_signed_links_combined_Tij.png>]
+
+LaTeX Warning: Reference `fig:signedlinks' on page 11 undefined on input line 1
+48.
+
+
+LaTeX Warning: Reference `fig:signedlinks' on page 11 undefined on input line 1
+48.
+
+
+Package natbib Warning: Citation `Coates1959' on page 11 undefined on input lin
+e 155.
+
+
+Package natbib Warning: Citation `Chen1976' on page 11 undefined on input line 
+155.
+
+
+LaTeX Warning: Reference `app:cycledecomp' on page 11 undefined on input line 1
+55.
+
+[11 <./key_links_network_revised_v1.pdf>]
+
+Package natbib Warning: Citation `Tarjan1972' on page 12 undefined on input lin
+e 178.
+
+
+Package natbib Warning: Citation `Johnson1975' on page 12 undefined on input li
+ne 178.
+
+[12]
+
+LaTeX Warning: Reference `fig:noxroscycles' on page 13 undefined on input line 
+186.
+
+
+LaTeX Warning: Reference `fig:signedlinks' on page 13 undefined on input line 1
+86.
+
+
+LaTeX Warning: Reference `eq:Tijcycles' on page 13 undefined on input line 186.
+
+
+
+LaTeX Warning: Reference `fig:noxroscycles' on page 13 undefined on input line 
+186.
+
+
+LaTeX Warning: Reference `fig:tgfbcycles' on page 13 undefined on input line 19
+5.
+
+
+LaTeX Warning: Reference `fig:signedlinks' on page 13 undefined on input line 2
+07.
+
+[13] [14 <./nox_ros_cycle_contributions.png>]
+
+LaTeX Warning: Reference `eq:Tijcycles' on page 15 undefined on input line 219.
+
+
+[15 <./tgfb_tgfb1r_cycle_contributions.png>]
+
+LaTeX Warning: Reference `fig:cyclefamilies' on page 16 undefined on input line
+ 226.
+
+
+LaTeX Warning: Reference `tab:cyclefamilies' on page 16 undefined on input line
+ 226.
+
+[16] [17 <./top20_abs_Tij_cycle_localization.png>] [18]
+
+LaTeX Warning: Reference `fig:pulseexamples' on page 19 undefined on input line
+ 266.
+
+[19 <./perturbation_examples.png>]
+
+LaTeX Warning: Reference `fig:transientrankingcomparison' on page 20 undefined 
+on input line 275.
+
+
+LaTeX Warning: Reference `fig:pulseexamples' on page 20 undefined on input line
+ 277.
+
+
+LaTeX Warning: Reference `fig:transientrankingcomparison' on page 20 undefined 
+on input line 282.
+
+[20]
+
+Package natbib Warning: Citation `Zeigler2016' on page 21 undefined on input li
+ne 296.
+
+[21 <./transient_cascade_rankings_comparison_revised_v1.png>]
+
+Package natbib Warning: Citation `Cheng2003' on page 22 undefined on input line
+ 300.
+
+
+Package natbib Warning: Citation `Sano2001' on page 22 undefined on input line 
+300.
+
+
+Package natbib Warning: Citation `Rosenkranz2004' on page 22 undefined on input
+ line 300.
+
+
+Package natbib Warning: Citation `Frangogiannis2019' on page 22 undefined on in
+put line 300.
+
+
+Package natbib Warning: Citation `Yu2000' on page 22 undefined on input line 30
+0.
+
+
+Package natbib Warning: Citation `Etoh2004' on page 22 undefined on input line 
+300.
+
+
+Package natbib Warning: Citation `Ma2017' on page 22 undefined on input line 30
+0.
+
+
+Package natbib Warning: Citation `Zhou2025' on page 22 undefined on input line 
+300.
+
+[22]
+
+Package natbib Warning: Citation `Zeigler2016' on page 23 undefined on input li
+ne 304.
+
+[23]
+
+Package natbib Warning: Citation `NeubertCaswell1997' on page 24 undefined on i
+nput line 310.
+
+
+Package natbib Warning: Citation `Asllani2018' on page 24 undefined on input li
+ne 310.
+
+
+Package natbib Warning: Citation `Nicolaou2020' on page 24 undefined on input l
+ine 310.
+
+
+Package natbib Warning: Citation `Duan2022' on page 24 undefined on input line 
+310.
+
+
+Package natbib Warning: Citation `Frangogiannis2019' on page 24 undefined on in
+put line 310.
+
+[24] [25]
+
+Package natbib Warning: Citation `Asllani2018' on page 26 undefined on input li
+ne 321.
+
+
+Package natbib Warning: Citation `Duan2022' on page 26 undefined on input line 
+321.
+
+
+Package natbib Warning: Citation `Clark2025' on page 26 undefined on input line
+ 321.
+
+[26]
+
+LaTeX Warning: Reference `eq:Tijcycles' on page 27 undefined on input line 336.
+
+
+[27]
+
+Package natbib Warning: Citation `Coates1959' on page 28 undefined on input lin
+e 374.
+
+
+Package natbib Warning: Citation `Chen1976' on page 28 undefined on input line 
+374.
+
+
+Package natbib Warning: Citation `Mason1953' on page 28 undefined on input line
+ 374.
+
+
+Package natbib Warning: Citation `Chen1976' on page 28 undefined on input line 
+374.
+
+
+LaTeX Warning: Reference `eq:cyclegain' on page 28 undefined on input line 388.
+
+
+
+LaTeX Warning: Reference `eq:Tijcycles' on page 28 undefined on input line 399.
+
+
+No file zeigler-revised-v1.bbl.
+
+Package natbib Warning: There were undefined citations.
+
+[28] (zeigler-revised-v1.aux)
+
+LaTeX Warning: There were undefined references.
+
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+
+Package rerunfilecheck Warning: File `zeigler-revised-v1.out' has changed.
+(rerunfilecheck)                Rerun to get outlines right
+(rerunfilecheck)                or use package `bookmark'.
+
+ )<C:/Users/yshif/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/
+cmbx10.pfb><C:/Users/yshif/AppData/Local/Programs/MiKTeX/fonts/type1/public/ams
+fonts/cm/cmbx12.pfb><C:/Users/yshif/AppData/Local/Programs/MiKTeX/fonts/type1/p
+ublic/amsfonts/cm/cmbx8.pfb><C:/Users/yshif/AppData/Local/Programs/MiKTeX/fonts
+/type1/public/amsfonts/cm/cmex10.pfb><C:/Users/yshif/AppData/Local/Programs/MiK
+TeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/yshif/AppData/Local/Pro
+grams/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi12.pfb><C:/Users/yshif/AppData/
+Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi6.pfb><C:/Users/yshif/
+AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi8.pfb><C:/User
+s/yshif/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb>
+<C:/Users/yshif/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cm
+r12.pfb><C:/Users/yshif/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfon
+ts/cm/cmr8.pfb><C:/Users/yshif/AppData/Local/Programs/MiKTeX/fonts/type1/public
+/amsfonts/cm/cmss8.pfb><C:/Users/yshif/AppData/Local/Programs/MiKTeX/fonts/type
+1/public/amsfonts/cm/cmsy10.pfb><C:/Users/yshif/AppData/Local/Programs/MiKTeX/f
+onts/type1/public/amsfonts/cm/cmsy6.pfb><C:/Users/yshif/AppData/Local/Programs/
+MiKTeX/fonts/type1/public/amsfonts/cm/cmsy8.pfb><C:/Users/yshif/AppData/Local/P
+rograms/MiKTeX/fonts/type1/public/amsfonts/cm/cmti12.pfb><C:/Users/yshif/AppDat
+a/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/symbols/msbm10.pfb>
+Output written on zeigler-revised-v1.pdf (28 pages, 2797638 bytes).
+Transcript written on zeigler-revised-v1.log.
+Latexmk: Getting log file 'zeigler-revised-v1.log'
+Latexmk: Examining 'zeigler-revised-v1.fls'
+Latexmk: Examining 'zeigler-revised-v1.log'
+Latexmk: Missing bbl file 'zeigler-revised-v1.bbl' in following:
+ No file zeigler-revised-v1.bbl.
+Latexmk: References changed.
+Latexmk: References changed.
+Latexmk: Log file says output to 'zeigler-revised-v1.pdf'
+Latexmk: Using bibtex to make bibliography file(s).
+  ===Source file 'zeigler-revised-v1.bbl' for 'pdflatex'
+Create bibtex zeigler-revised-v1
+Latexmk: Found bibliography file(s):
+  ./zeigler-references.bib
+  ./zeigler-revised-v1Notes.bib
+Latexmk: applying rule 'bibtex zeigler-revised-v1'...
+Rule 'bibtex zeigler-revised-v1':  Reasons for rerun
+Category 'other':
+  Rerun of 'bibtex zeigler-revised-v1' forced or previously required:
+    Reason or flag: 'Initial set up of rule'
+
+------------
+Run number 1 of rule 'bibtex zeigler-revised-v1'
+------------
+------------
+Running 'bibtex  "zeigler-revised-v1.aux"'
+------------
+This is BibTeX, Version 0.99e (MiKTeX 25.12)
+The top-level auxiliary file: zeigler-revised-v1.aux
+The style file: apsrev4-2.bst
+Database file #1: zeigler-revised-v1Notes.bib
+Database file #2: zeigler-references.bib
+apsrev4-2.bst 2019-01-14 (MD) hand-edited version of apsrev4-1.bst
+Control: key (0) 
+Control: author (72) initials jnrlst
+Control: editor formatted (1) identically to author
+Control: production of article title (-1) disabled
+Control: page (0) single
+Control: year (1) truncated
+Control: production of eprint (0) enabled
+Latexmk: applying rule 'pdflatex'...
+Rule 'pdflatex':  Reasons for rerun
+Changed files or newly in use/created:
+  zeigler-revised-v1.aux
+  zeigler-revised-v1.bbl
+  zeigler-revised-v1.out
+
+------------
+Run number 2 of rule 'pdflatex'
+------------
+------------
+Running 'pdflatex  -interaction=nonstopmode -halt-on-error -recorder  "zeigler-revised-v1.tex"'
+------------
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex.fmt)
+ restricted \write18 enabled.
+entering extended mode
+(zeigler-revised-v1.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-12-24>
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/revtex\revtex4-2.cls
+Document Class: revtex4-2 2022/06/05 4.2f (https://journals.aps.org/revtex/ for
+ documentation)
+ltxutil[2022/06/05 4.2f utilities package (portions licensed from W. E. Baxter 
+web at superscript.com)]
+ltxfront[2022/06/05 4.2f frontmatter package (AO,DPC,MD)]
+ltxgrid[2022/06/05 4.2f page grid package (portions licensed from W. E. Baxter 
+web at superscript.com)]
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/revtex\aps4-2.rtx)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/revtex\aps12pt4-2.rtx)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/textcase\textcase.sty)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/natbib\natbib.sty)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/revtex\revsymb4-2.sty))
+ (C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsmath.sty
+For additional information on amsmath, use the `?' option.
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amstext.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.sty))
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.sty)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.sty))
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amssymb.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amsfonts.sty))
+ (C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/tools\bm.sty)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/physics\physics.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/l3packages/xparse\xpars
+e.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/l3kernel\expl3.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pdf
+tex.def))))
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphics.c
+fg)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\pdftex.def
+)))
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/multirow\multirow.sty)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.sty
+)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefine
+keys.sty)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfescape.s
+ty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmds
+.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.s
+ty)))
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/hycolor\hycolor.sty)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\nameref.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.sty)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\gettit
+lestring.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.sty
+))
+
+Package nameref Warning: The definition of \label has changed! 
+(nameref)                Check your packages! 
+(nameref)                Replacing it with the kernel definition on input line 
+149.
+
+) (C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty
+)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringenc.s
+ty) (C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def
+) (C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intcalc.sty
+) (C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.def)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigintcalc
+.sty)))
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hpdftex.def
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\rerunfil
+echeck.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter\uniquec
+ounter.sty)))
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\xcolor.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color.cfg)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathcolor.ltx)
+) (zeigler-revised-v1.aux)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mk
+ii
+[Loading MPS to PDF converter (version 2006.09.02).]
+)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-b
+ase.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.c
+fg)) (zeigler-revised-v1.out) (zeigler-revised-v1.out)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd)
+[1{C:/Users/yshif/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}]
+
+Package natbib Warning: Citation `PorterTurner2009' on page 2 undefined on inpu
+t line 31.
+
+
+Package natbib Warning: Citation `Frangogiannis2019' on page 2 undefined on inp
+ut line 31.
+
+[2]
+
+Package natbib Warning: Citation `Zeigler2016' on page 3 undefined on input lin
+e 33.
+
+
+Package natbib Warning: Citation `Thomas1994' on page 3 undefined on input line
+ 35.
+
+
+Package natbib Warning: Citation `Soule2006' on page 3 undefined on input line 
+35.
+
+
+Package natbib Warning: Citation `FeliuWiuf2015' on page 3 undefined on input l
+ine 35.
+
+[3]
+
+Package natbib Warning: Citation `Kraeutler2010' on page 4 undefined on input l
+ine 43.
+
+
+Package natbib Warning: Citation `Clark2025' on page 4 undefined on input line 
+43.
+
+[4]
+
+Package natbib Warning: Citation `Zeigler2016' on page 5 undefined on input lin
+e 50.
+
+
+Package natbib Warning: Citation `NetfluxRepo' on page 5 undefined on input lin
+e 50.
+
+[5] [6]
+
+Package natbib Warning: Citation `restrepo2006characterizing' on page 7 undefin
+ed on input line 92.
+
+[7]
+
+Package natbib Warning: Citation `Trefethen1993' on page 8 undefined on input l
+ine 111.
+
+
+Package natbib Warning: Citation `FarrellIoannou1996' on page 8 undefined on in
+put line 111.
+
+
+Package natbib Warning: Citation `NeubertCaswell1997' on page 8 undefined on in
+put line 111.
+
+
+Package natbib Warning: Citation `Schmid2007' on page 8 undefined on input line
+ 111.
+
+[8] [9 <./spectra.png>] [10 <./ranked_signed_links_combined_Tij.png>]
+
+Package natbib Warning: Citation `Coates1959' on page 11 undefined on input lin
+e 155.
+
+
+Package natbib Warning: Citation `Chen1976' on page 11 undefined on input line 
+155.
+
+[11 <./key_links_network_revised_v1.pdf>]
+
+Package natbib Warning: Citation `Tarjan1972' on page 12 undefined on input lin
+e 178.
+
+
+Package natbib Warning: Citation `Johnson1975' on page 12 undefined on input li
+ne 178.
+
+[12] [13] [14 <./nox_ros_cycle_contributions.png>] [15 <./tgfb_tgfb1r_cycle_con
+tributions.png>] [16] [17 <./top20_abs_Tij_cycle_localization.png>] [18]
+[19 <./perturbation_examples.png>] [20]
+
+Package natbib Warning: Citation `Zeigler2016' on page 21 undefined on input li
+ne 296.
+
+[21 <./transient_cascade_rankings_comparison_revised_v1.png>]
+
+Package natbib Warning: Citation `Cheng2003' on page 22 undefined on input line
+ 300.
+
+
+Package natbib Warning: Citation `Sano2001' on page 22 undefined on input line 
+300.
+
+
+Package natbib Warning: Citation `Rosenkranz2004' on page 22 undefined on input
+ line 300.
+
+
+Package natbib Warning: Citation `Frangogiannis2019' on page 22 undefined on in
+put line 300.
+
+
+Package natbib Warning: Citation `Yu2000' on page 22 undefined on input line 30
+0.
+
+
+Package natbib Warning: Citation `Etoh2004' on page 22 undefined on input line 
+300.
+
+
+Package natbib Warning: Citation `Ma2017' on page 22 undefined on input line 30
+0.
+
+
+Package natbib Warning: Citation `Zhou2025' on page 22 undefined on input line 
+300.
+
+[22]
+
+Package natbib Warning: Citation `Zeigler2016' on page 23 undefined on input li
+ne 304.
+
+[23]
+
+Package natbib Warning: Citation `NeubertCaswell1997' on page 24 undefined on i
+nput line 310.
+
+
+Package natbib Warning: Citation `Asllani2018' on page 24 undefined on input li
+ne 310.
+
+
+Package natbib Warning: Citation `Nicolaou2020' on page 24 undefined on input l
+ine 310.
+
+
+Package natbib Warning: Citation `Duan2022' on page 24 undefined on input line 
+310.
+
+
+Package natbib Warning: Citation `Frangogiannis2019' on page 24 undefined on in
+put line 310.
+
+[24] [25]
+
+Package natbib Warning: Citation `Asllani2018' on page 26 undefined on input li
+ne 321.
+
+
+Package natbib Warning: Citation `Duan2022' on page 26 undefined on input line 
+321.
+
+
+Package natbib Warning: Citation `Clark2025' on page 26 undefined on input line
+ 321.
+
+[26] [27]
+
+Package natbib Warning: Citation `Coates1959' on page 28 undefined on input lin
+e 374.
+
+
+Package natbib Warning: Citation `Chen1976' on page 28 undefined on input line 
+374.
+
+
+Package natbib Warning: Citation `Mason1953' on page 28 undefined on input line
+ 374.
+
+
+Package natbib Warning: Citation `Chen1976' on page 28 undefined on input line 
+374.
+
+(zeigler-revised-v1.bbl
+
+LaTeX Warning: Reference `LastBibItem' on page 28 undefined on input line 9.
+
+[28] [29])
+
+Package natbib Warning: There were undefined citations.
+
+[30] (zeigler-revised-v1.aux
+
+Package natbib Warning: Citation(s) may have changed.
+(natbib)                Rerun to get citations correct.
+
+)
+
+LaTeX Warning: There were undefined references.
+
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+
+Package rerunfilecheck Warning: File `zeigler-revised-v1.out' has changed.
+(rerunfilecheck)                Rerun to get outlines right
+(rerunfilecheck)                or use package `bookmark'.
+
+ )<C:/Users/yshif/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/
+cmbx10.pfb><C:/Users/yshif/AppData/Local/Programs/MiKTeX/fonts/type1/public/ams
+fonts/cm/cmbx12.pfb><C:/Users/yshif/AppData/Local/Programs/MiKTeX/fonts/type1/p
+ublic/amsfonts/cm/cmbx8.pfb><C:/Users/yshif/AppData/Local/Programs/MiKTeX/fonts
+/type1/public/amsfonts/cm/cmex10.pfb><C:/Users/yshif/AppData/Local/Programs/MiK
+TeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/yshif/AppData/Local/Pro
+grams/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi12.pfb><C:/Users/yshif/AppData/
+Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi6.pfb><C:/Users/yshif/
+AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi8.pfb><C:/User
+s/yshif/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb>
+<C:/Users/yshif/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cm
+r12.pfb><C:/Users/yshif/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfon
+ts/cm/cmr8.pfb><C:/Users/yshif/AppData/Local/Programs/MiKTeX/fonts/type1/public
+/amsfonts/cm/cmss8.pfb><C:/Users/yshif/AppData/Local/Programs/MiKTeX/fonts/type
+1/public/amsfonts/cm/cmsy10.pfb><C:/Users/yshif/AppData/Local/Programs/MiKTeX/f
+onts/type1/public/amsfonts/cm/cmsy6.pfb><C:/Users/yshif/AppData/Local/Programs/
+MiKTeX/fonts/type1/public/amsfonts/cm/cmsy8.pfb><C:/Users/yshif/AppData/Local/P
+rograms/MiKTeX/fonts/type1/public/amsfonts/cm/cmti10.pfb><C:/Users/yshif/AppDat
+a/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmti12.pfb><C:/Users/ysh
+if/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmtt10.pfb><C:/
+Users/yshif/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/symbols/m
+sbm10.pfb>
+Output written on zeigler-revised-v1.pdf (30 pages, 2858157 bytes).
+Transcript written on zeigler-revised-v1.log.
+Latexmk: Getting log file 'zeigler-revised-v1.log'
+Latexmk: Examining 'zeigler-revised-v1.fls'
+Latexmk: Examining 'zeigler-revised-v1.log'
+Latexmk: Found input bbl file 'zeigler-revised-v1.bbl'
+Latexmk: References changed.
+Latexmk: References changed.
+Latexmk: References changed.
+Latexmk: Log file says output to 'zeigler-revised-v1.pdf'
+Latexmk: Using bibtex to make bibliography file(s).
+  ===Source file 'zeigler-revised-v1.bbl' for 'pdflatex'
+Latexmk: Found bibliography file(s):
+  ./zeigler-references.bib
+  ./zeigler-revised-v1Notes.bib
+Latexmk: applying rule 'bibtex zeigler-revised-v1'...
+Rule 'bibtex zeigler-revised-v1':  Reasons for rerun
+Changed files or newly in use/created:
+  zeigler-revised-v1.aux
+
+------------
+Run number 2 of rule 'bibtex zeigler-revised-v1'
+------------
+------------
+Running 'bibtex  "zeigler-revised-v1.aux"'
+------------
+This is BibTeX, Version 0.99e (MiKTeX 25.12)
+The top-level auxiliary file: zeigler-revised-v1.aux
+The style file: apsrev4-2.bst
+Database file #1: zeigler-revised-v1Notes.bib
+Database file #2: zeigler-references.bib
+apsrev4-2.bst 2019-01-14 (MD) hand-edited version of apsrev4-1.bst
+Control: key (0) 
+Control: author (72) initials jnrlst
+Control: editor formatted (1) identically to author
+Control: production of article title (-1) disabled
+Control: page (0) single
+Control: year (1) truncated
+Control: production of eprint (0) enabled
+Latexmk: applying rule 'pdflatex'...
+Rule 'pdflatex':  Reasons for rerun
+Changed files or newly in use/created:
+  zeigler-revised-v1.aux
+  zeigler-revised-v1.out
+
+------------
+Run number 3 of rule 'pdflatex'
+------------
+------------
+Running 'pdflatex  -interaction=nonstopmode -halt-on-error -recorder  "zeigler-revised-v1.tex"'
+------------
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex.fmt)
+ restricted \write18 enabled.
+entering extended mode
+(zeigler-revised-v1.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-12-24>
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/revtex\revtex4-2.cls
+Document Class: revtex4-2 2022/06/05 4.2f (https://journals.aps.org/revtex/ for
+ documentation)
+ltxutil[2022/06/05 4.2f utilities package (portions licensed from W. E. Baxter 
+web at superscript.com)]
+ltxfront[2022/06/05 4.2f frontmatter package (AO,DPC,MD)]
+ltxgrid[2022/06/05 4.2f page grid package (portions licensed from W. E. Baxter 
+web at superscript.com)]
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/revtex\aps4-2.rtx)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/revtex\aps12pt4-2.rtx)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/textcase\textcase.sty)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/natbib\natbib.sty)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/revtex\revsymb4-2.sty))
+ (C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsmath.sty
+For additional information on amsmath, use the `?' option.
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amstext.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.sty))
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.sty)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.sty))
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amssymb.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amsfonts.sty))
+ (C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/tools\bm.sty)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/physics\physics.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/l3packages/xparse\xpars
+e.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/l3kernel\expl3.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pdf
+tex.def))))
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphics.c
+fg)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\pdftex.def
+)))
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/multirow\multirow.sty)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.sty
+)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefine
+keys.sty)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfescape.s
+ty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmds
+.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.s
+ty)))
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/hycolor\hycolor.sty)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\nameref.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.sty)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\gettit
+lestring.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.sty
+))
+
+Package nameref Warning: The definition of \label has changed! 
+(nameref)                Check your packages! 
+(nameref)                Replacing it with the kernel definition on input line 
+149.
+
+) (C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty
+)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringenc.s
+ty) (C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def
+) (C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intcalc.sty
+) (C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.def)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigintcalc
+.sty)))
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hpdftex.def
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\rerunfil
+echeck.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter\uniquec
+ounter.sty)))
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\xcolor.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color.cfg)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathcolor.ltx)
+) (zeigler-revised-v1.aux)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mk
+ii
+[Loading MPS to PDF converter (version 2006.09.02).]
+)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-b
+ase.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.c
+fg)) (zeigler-revised-v1.out) (zeigler-revised-v1.out)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd)
+[1{C:/Users/yshif/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}] [2]
+[3] [4] [5] [6] [7] [8] [9 <./spectra.png>] [10 <./ranked_signed_links_combined
+_Tij.png>] [11 <./key_links_network_revised_v1.pdf>] [12] [13 <./nox_ros_cycle_
+contributions.png>] [14 <./tgfb_tgfb1r_cycle_contributions.png>] [15] [16]
+[17 <./top20_abs_Tij_cycle_localization.png>] [18] [19 <./perturbation_examples
+.png>] [20] [21 <./transient_cascade_rankings_comparison_revised_v1.png>]
+[22] [23] [24] [25] [26] [27] (zeigler-revised-v1.bbl [28] [29]) [30]
+(zeigler-revised-v1.aux)
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+ )<C:/Users/yshif/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/
+cmbx10.pfb><C:/Users/yshif/AppData/Local/Programs/MiKTeX/fonts/type1/public/ams
+fonts/cm/cmbx12.pfb><C:/Users/yshif/AppData/Local/Programs/MiKTeX/fonts/type1/p
+ublic/amsfonts/cm/cmbx8.pfb><C:/Users/yshif/AppData/Local/Programs/MiKTeX/fonts
+/type1/public/amsfonts/cm/cmex10.pfb><C:/Users/yshif/AppData/Local/Programs/MiK
+TeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/yshif/AppData/Local/Pro
+grams/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi12.pfb><C:/Users/yshif/AppData/
+Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi6.pfb><C:/Users/yshif/
+AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi8.pfb><C:/User
+s/yshif/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb>
+<C:/Users/yshif/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cm
+r12.pfb><C:/Users/yshif/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfon
+ts/cm/cmr8.pfb><C:/Users/yshif/AppData/Local/Programs/MiKTeX/fonts/type1/public
+/amsfonts/cm/cmss8.pfb><C:/Users/yshif/AppData/Local/Programs/MiKTeX/fonts/type
+1/public/amsfonts/cm/cmsy10.pfb><C:/Users/yshif/AppData/Local/Programs/MiKTeX/f
+onts/type1/public/amsfonts/cm/cmsy6.pfb><C:/Users/yshif/AppData/Local/Programs/
+MiKTeX/fonts/type1/public/amsfonts/cm/cmsy8.pfb><C:/Users/yshif/AppData/Local/P
+rograms/MiKTeX/fonts/type1/public/amsfonts/cm/cmti10.pfb><C:/Users/yshif/AppDat
+a/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmti12.pfb><C:/Users/ysh
+if/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmtt10.pfb><C:/
+Users/yshif/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/symbols/m
+sbm10.pfb>
+Output written on zeigler-revised-v1.pdf (30 pages, 2863406 bytes).
+Transcript written on zeigler-revised-v1.log.
+Latexmk: Getting log file 'zeigler-revised-v1.log'
+Latexmk: Examining 'zeigler-revised-v1.fls'
+Latexmk: Examining 'zeigler-revised-v1.log'
+Latexmk: Found input bbl file 'zeigler-revised-v1.bbl'
+Latexmk: References changed.
+Latexmk: Log file says output to 'zeigler-revised-v1.pdf'
+Latexmk: Using bibtex to make bibliography file(s).
+  ===Source file 'zeigler-revised-v1.bbl' for 'pdflatex'
+Latexmk: Found bibliography file(s):
+  ./zeigler-references.bib
+  ./zeigler-revised-v1Notes.bib
+Latexmk: applying rule 'bibtex zeigler-revised-v1'...
+Rule 'bibtex zeigler-revised-v1':  Reasons for rerun
+Changed files or newly in use/created:
+  zeigler-revised-v1.aux
+
+------------
+Run number 3 of rule 'bibtex zeigler-revised-v1'
+------------
+------------
+Running 'bibtex  "zeigler-revised-v1.aux"'
+------------
+This is BibTeX, Version 0.99e (MiKTeX 25.12)
+The top-level auxiliary file: zeigler-revised-v1.aux
+The style file: apsrev4-2.bst
+Database file #1: zeigler-revised-v1Notes.bib
+Database file #2: zeigler-references.bib
+apsrev4-2.bst 2019-01-14 (MD) hand-edited version of apsrev4-1.bst
+Control: key (0) 
+Control: author (72) initials jnrlst
+Control: editor formatted (1) identically to author
+Control: production of article title (-1) disabled
+Control: page (0) single
+Control: year (1) truncated
+Control: production of eprint (0) enabled
+Latexmk: applying rule 'pdflatex'...
+Rule 'pdflatex':  Reasons for rerun
+Changed files or newly in use/created:
+  zeigler-revised-v1.aux
+
+------------
+Run number 4 of rule 'pdflatex'
+------------
+------------
+Running 'pdflatex  -interaction=nonstopmode -halt-on-error -recorder  "zeigler-revised-v1.tex"'
+------------
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex.fmt)
+ restricted \write18 enabled.
+entering extended mode
+(zeigler-revised-v1.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-12-24>
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/revtex\revtex4-2.cls
+Document Class: revtex4-2 2022/06/05 4.2f (https://journals.aps.org/revtex/ for
+ documentation)
+ltxutil[2022/06/05 4.2f utilities package (portions licensed from W. E. Baxter 
+web at superscript.com)]
+ltxfront[2022/06/05 4.2f frontmatter package (AO,DPC,MD)]
+ltxgrid[2022/06/05 4.2f page grid package (portions licensed from W. E. Baxter 
+web at superscript.com)]
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/revtex\aps4-2.rtx)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/revtex\aps12pt4-2.rtx)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/textcase\textcase.sty)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/natbib\natbib.sty)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/revtex\revsymb4-2.sty))
+ (C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsmath.sty
+For additional information on amsmath, use the `?' option.
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amstext.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.sty))
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.sty)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.sty))
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amssymb.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amsfonts.sty))
+ (C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/tools\bm.sty)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/physics\physics.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/l3packages/xparse\xpars
+e.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/l3kernel\expl3.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pdf
+tex.def))))
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphics.c
+fg)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\pdftex.def
+)))
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/multirow\multirow.sty)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.sty
+)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefine
+keys.sty)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfescape.s
+ty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmds
+.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.s
+ty)))
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/hycolor\hycolor.sty)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\nameref.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.sty)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\gettit
+lestring.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.sty
+))
+
+Package nameref Warning: The definition of \label has changed! 
+(nameref)                Check your packages! 
+(nameref)                Replacing it with the kernel definition on input line 
+149.
+
+) (C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty
+)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringenc.s
+ty) (C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def
+) (C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intcalc.sty
+) (C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.def)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigintcalc
+.sty)))
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hpdftex.def
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\rerunfil
+echeck.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter\uniquec
+ounter.sty)))
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\xcolor.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color.cfg)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathcolor.ltx)
+) (zeigler-revised-v1.aux)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mk
+ii
+[Loading MPS to PDF converter (version 2006.09.02).]
+)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-b
+ase.sty
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.c
+fg)) (zeigler-revised-v1.out) (zeigler-revised-v1.out)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd)
+(C:\Users\yshif\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd)
+[1{C:/Users/yshif/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}] [2]
+[3] [4] [5] [6] [7] [8] [9 <./spectra.png>] [10 <./ranked_signed_links_combined
+_Tij.png>] [11 <./key_links_network_revised_v1.pdf>] [12] [13 <./nox_ros_cycle_
+contributions.png>] [14 <./tgfb_tgfb1r_cycle_contributions.png>] [15] [16]
+[17 <./top20_abs_Tij_cycle_localization.png>] [18] [19 <./perturbation_examples
+.png>] [20] [21 <./transient_cascade_rankings_comparison_revised_v1.png>]
+[22] [23] [24] [25] [26] [27] (zeigler-revised-v1.bbl [28] [29]) [30]
+(zeigler-revised-v1.aux) )<C:/Users/yshif/AppData/Local/Programs/MiKTeX/fonts/t
+ype1/public/amsfonts/cm/cmbx10.pfb><C:/Users/yshif/AppData/Local/Programs/MiKTe
+X/fonts/type1/public/amsfonts/cm/cmbx12.pfb><C:/Users/yshif/AppData/Local/Progr
+ams/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx8.pfb><C:/Users/yshif/AppData/Loc
+al/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmex10.pfb><C:/Users/yshif/Ap
+pData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users
+/yshif/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi12.pfb>
+<C:/Users/yshif/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cm
+mi6.pfb><C:/Users/yshif/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfon
+ts/cm/cmmi8.pfb><C:/Users/yshif/AppData/Local/Programs/MiKTeX/fonts/type1/publi
+c/amsfonts/cm/cmr10.pfb><C:/Users/yshif/AppData/Local/Programs/MiKTeX/fonts/typ
+e1/public/amsfonts/cm/cmr12.pfb><C:/Users/yshif/AppData/Local/Programs/MiKTeX/f
+onts/type1/public/amsfonts/cm/cmr8.pfb><C:/Users/yshif/AppData/Local/Programs/M
+iKTeX/fonts/type1/public/amsfonts/cm/cmss8.pfb><C:/Users/yshif/AppData/Local/Pr
+ograms/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/yshif/AppData
+/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy6.pfb><C:/Users/yshif
+/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy8.pfb><C:/Use
+rs/yshif/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmti10.pf
+b><C:/Users/yshif/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/
+cmti12.pfb><C:/Users/yshif/AppData/Local/Programs/MiKTeX/fonts/type1/public/ams
+fonts/cm/cmtt10.pfb><C:/Users/yshif/AppData/Local/Programs/MiKTeX/fonts/type1/p
+ublic/amsfonts/symbols/msbm10.pfb>
+Output written on zeigler-revised-v1.pdf (30 pages, 2863406 bytes).
+Transcript written on zeigler-revised-v1.log.
+Latexmk: Getting log file 'zeigler-revised-v1.log'
+Latexmk: Examining 'zeigler-revised-v1.fls'
+Latexmk: Examining 'zeigler-revised-v1.log'
+Latexmk: Found input bbl file 'zeigler-revised-v1.bbl'
+Latexmk: Log file says output to 'zeigler-revised-v1.pdf'
+Latexmk: Using bibtex to make bibliography file(s).
+  ===Source file 'zeigler-revised-v1.bbl' for 'pdflatex'
+Latexmk: Found bibliography file(s):
+  ./zeigler-references.bib
+  ./zeigler-revised-v1Notes.bib
+Latexmk: All targets (zeigler-revised-v1.pdf) are up-to-date
+
+Reverting Windows console CPs to (in,out) = (437,65001)

@@ -1,0 +1,344 @@
+%apsrev4-2.bst 2019-01-14 (MD) hand-edited version of apsrev4-1.bst
+%Control: key (0)
+%Control: author (72) initials jnrlst
+%Control: editor formatted (1) identically to author
+%Control: production of article title (-1) disabled
+%Control: page (0) single
+%Control: year (1) truncated
+%Control: production of eprint (0) enabled
+\begin{thebibliography}{29}%
+\makeatletter
+\providecommand \@ifxundefined [1]{%
+ \@ifx{#1\undefined}
+}%
+\providecommand \@ifnum [1]{%
+ \ifnum #1\expandafter \@firstoftwo
+ \else \expandafter \@secondoftwo
+ \fi
+}%
+\providecommand \@ifx [1]{%
+ \ifx #1\expandafter \@firstoftwo
+ \else \expandafter \@secondoftwo
+ \fi
+}%
+\providecommand \natexlab [1]{#1}%
+\providecommand \enquote  [1]{``#1''}%
+\providecommand \bibnamefont  [1]{#1}%
+\providecommand \bibfnamefont [1]{#1}%
+\providecommand \citenamefont [1]{#1}%
+\providecommand \href@noop [0]{\@secondoftwo}%
+\providecommand \href [0]{\begingroup \@sanitize@url \@href}%
+\providecommand \@href[1]{\@@startlink{#1}\@@href}%
+\providecommand \@@href[1]{\endgroup#1\@@endlink}%
+\providecommand \@sanitize@url [0]{\catcode `\\12\catcode `\$12\catcode
+  `\&12\catcode `\#12\catcode `\^12\catcode `\_12\catcode `\%12\relax}%
+\providecommand \@@startlink[1]{}%
+\providecommand \@@endlink[0]{}%
+\providecommand \url  [0]{\begingroup\@sanitize@url \@url }%
+\providecommand \@url [1]{\endgroup\@href {#1}{\urlprefix }}%
+\providecommand \urlprefix  [0]{URL }%
+\providecommand \Eprint [0]{\href }%
+\providecommand \doibase [0]{https://doi.org/}%
+\providecommand \selectlanguage [0]{\@gobble}%
+\providecommand \bibinfo  [0]{\@secondoftwo}%
+\providecommand \bibfield  [0]{\@secondoftwo}%
+\providecommand \translation [1]{[#1]}%
+\providecommand \BibitemOpen [0]{}%
+\providecommand \bibitemStop [0]{}%
+\providecommand \bibitemNoStop [0]{.\EOS\space}%
+\providecommand \EOS [0]{\spacefactor3000\relax}%
+\providecommand \BibitemShut  [1]{\csname bibitem#1\endcsname}%
+\let\auto@bib@innerbib\@empty
+%</preamble>
+\bibitem [{\citenamefont {Porter}\ and\ \citenamefont
+  {Turner}(2009)}]{PorterTurner2009}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {K.~E.}\ \bibnamefont
+  {Porter}}\ and\ \bibinfo {author} {\bibfnamefont {N.~A.}\ \bibnamefont
+  {Turner}},\ }\href {https://doi.org/10.1016/j.pharmthera.2009.05.002}
+  {\bibfield  {journal} {\bibinfo  {journal} {Pharmacology \& Therapeutics}\
+  }\textbf {\bibinfo {volume} {123}},\ \bibinfo {pages} {255} (\bibinfo {year}
+  {2009})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Frangogiannis}(2019)}]{Frangogiannis2019}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {N.~G.}\ \bibnamefont
+  {Frangogiannis}},\ }\href {https://doi.org/10.1016/j.mam.2018.07.001}
+  {\bibfield  {journal} {\bibinfo  {journal} {Molecular Aspects of Medicine}\
+  }\textbf {\bibinfo {volume} {65}},\ \bibinfo {pages} {70} (\bibinfo {year}
+  {2019})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Zeigler}\ \emph {et~al.}(2016)\citenamefont
+  {Zeigler}, \citenamefont {Richardson}, \citenamefont {Holmes},\ and\
+  \citenamefont {Saucerman}}]{Zeigler2016}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.~C.}\ \bibnamefont
+  {Zeigler}}, \bibinfo {author} {\bibfnamefont {W.~J.}\ \bibnamefont
+  {Richardson}}, \bibinfo {author} {\bibfnamefont {J.~W.}\ \bibnamefont
+  {Holmes}},\ and\ \bibinfo {author} {\bibfnamefont {J.~J.}\ \bibnamefont
+  {Saucerman}},\ }\href {https://doi.org/10.1016/j.yjmcc.2016.03.008}
+  {\bibfield  {journal} {\bibinfo  {journal} {Journal of Molecular and Cellular
+  Cardiology}\ }\textbf {\bibinfo {volume} {94}},\ \bibinfo {pages} {72}
+  (\bibinfo {year} {2016})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Thomas}(1994)}]{Thomas1994}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.}~\bibnamefont
+  {Thomas}},\ }\href {https://doi.org/10.1002/bbpc.19940980916} {\bibfield
+  {journal} {\bibinfo  {journal} {Berichte der Bunsengesellschaft f{\"u}r
+  physikalische Chemie}\ }\textbf {\bibinfo {volume} {98}},\ \bibinfo {pages}
+  {1148} (\bibinfo {year} {1994})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Soul{\'e}}(2006)}]{Soule2006}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {C.}~\bibnamefont
+  {Soul{\'e}}},\ }\href {https://doi.org/10.1016/j.crvi.2005.10.002} {\bibfield
+   {journal} {\bibinfo  {journal} {Comptes Rendus Biologies}\ }\textbf
+  {\bibinfo {volume} {329}},\ \bibinfo {pages} {13} (\bibinfo {year}
+  {2006})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Feliu}\ and\ \citenamefont
+  {Wiuf}(2015)}]{FeliuWiuf2015}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {E.}~\bibnamefont
+  {Feliu}}\ and\ \bibinfo {author} {\bibfnamefont {C.}~\bibnamefont {Wiuf}},\
+  }\href {https://doi.org/10.1186/s12918-015-0164-0} {\bibfield  {journal}
+  {\bibinfo  {journal} {BMC Systems Biology}\ }\textbf {\bibinfo {volume}
+  {9}},\ \bibinfo {pages} {22} (\bibinfo {year} {2015})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Kraeutler}\ \emph {et~al.}(2010)\citenamefont
+  {Kraeutler}, \citenamefont {Soltis},\ and\ \citenamefont
+  {Saucerman}}]{Kraeutler2010}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.~J.}\ \bibnamefont
+  {Kraeutler}}, \bibinfo {author} {\bibfnamefont {A.~R.}\ \bibnamefont
+  {Soltis}},\ and\ \bibinfo {author} {\bibfnamefont {J.~J.}\ \bibnamefont
+  {Saucerman}},\ }\href {https://doi.org/10.1186/1752-0509-4-157} {\bibfield
+  {journal} {\bibinfo  {journal} {BMC Systems Biology}\ }\textbf {\bibinfo
+  {volume} {4}},\ \bibinfo {pages} {157} (\bibinfo {year} {2010})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Clark}\ \emph {et~al.}(2025)\citenamefont {Clark},
+  \citenamefont {Chowkwale}, \citenamefont {Paap}, \citenamefont {Dang},\ and\
+  \citenamefont {Saucerman}}]{Clark2025}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.~P.}\ \bibnamefont
+  {Clark}}, \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Chowkwale}},
+  \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont {Paap}}, \bibinfo {author}
+  {\bibfnamefont {S.}~\bibnamefont {Dang}},\ and\ \bibinfo {author}
+  {\bibfnamefont {J.~J.}\ \bibnamefont {Saucerman}},\ }\href
+  {https://doi.org/10.1371/journal.pcbi.1012864} {\bibfield  {journal}
+  {\bibinfo  {journal} {PLOS Computational Biology}\ }\textbf {\bibinfo
+  {volume} {21}},\ \bibinfo {pages} {e1012864} (\bibinfo {year}
+  {2025})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {{Saucerman Lab}}(2026)}]{NetfluxRepo}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibnamefont {{Saucerman Lab}}},\
+  }\href@noop {} {\bibinfo {title} {Netflux}},\ \bibinfo {howpublished}
+  {\url{https://github.com/saucermanlab/Netflux}} (\bibinfo {year} {2026}),\
+  \bibinfo {note} {accessed 2026-08-26}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Restrepo}\ \emph {et~al.}(2006)\citenamefont
+  {Restrepo}, \citenamefont {Ott},\ and\ \citenamefont
+  {Hunt}}]{restrepo2006characterizing}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.~G.}\ \bibnamefont
+  {Restrepo}}, \bibinfo {author} {\bibfnamefont {E.}~\bibnamefont {Ott}},\ and\
+  \bibinfo {author} {\bibfnamefont {B.~R.}\ \bibnamefont {Hunt}},\ }\href
+  {https://doi.org/10.1103/PhysRevLett.97.094102} {\bibfield  {journal}
+  {\bibinfo  {journal} {Physical Review Letters}\ }\textbf {\bibinfo {volume}
+  {97}},\ \bibinfo {pages} {094102} (\bibinfo {year} {2006})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Trefethen}\ \emph {et~al.}(1993)\citenamefont
+  {Trefethen}, \citenamefont {Trefethen}, \citenamefont {Reddy},\ and\
+  \citenamefont {Driscoll}}]{Trefethen1993}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {L.~N.}\ \bibnamefont
+  {Trefethen}}, \bibinfo {author} {\bibfnamefont {A.~E.}\ \bibnamefont
+  {Trefethen}}, \bibinfo {author} {\bibfnamefont {S.~C.}\ \bibnamefont
+  {Reddy}},\ and\ \bibinfo {author} {\bibfnamefont {T.~A.}\ \bibnamefont
+  {Driscoll}},\ }\href {https://doi.org/10.1126/science.261.5121.578}
+  {\bibfield  {journal} {\bibinfo  {journal} {Science}\ }\textbf {\bibinfo
+  {volume} {261}},\ \bibinfo {pages} {578} (\bibinfo {year}
+  {1993})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Farrell}\ and\ \citenamefont
+  {Ioannou}(1996)}]{FarrellIoannou1996}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {B.~F.}\ \bibnamefont
+  {Farrell}}\ and\ \bibinfo {author} {\bibfnamefont {P.~J.}\ \bibnamefont
+  {Ioannou}},\ }\href
+  {https://doi.org/10.1175/1520-0469(1996)053<2025:GSTPIA>2.0.CO;2} {\bibfield
+  {journal} {\bibinfo  {journal} {Journal of the Atmospheric Sciences}\
+  }\textbf {\bibinfo {volume} {53}},\ \bibinfo {pages} {2025} (\bibinfo {year}
+  {1996})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Neubert}\ and\ \citenamefont
+  {Caswell}(1997)}]{NeubertCaswell1997}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.~G.}\ \bibnamefont
+  {Neubert}}\ and\ \bibinfo {author} {\bibfnamefont {H.}~\bibnamefont
+  {Caswell}},\ }\href
+  {https://doi.org/10.1890/0012-9658(1997)078[0653:ATRFMT]2.0.CO;2} {\bibfield
+  {journal} {\bibinfo  {journal} {Ecology}\ }\textbf {\bibinfo {volume} {78}},\
+  \bibinfo {pages} {653} (\bibinfo {year} {1997})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Schmid}(2007)}]{Schmid2007}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {P.~J.}\ \bibnamefont
+  {Schmid}},\ }\href {https://doi.org/10.1146/annurev.fluid.38.050304.092139}
+  {\bibfield  {journal} {\bibinfo  {journal} {Annual Review of Fluid
+  Mechanics}\ }\textbf {\bibinfo {volume} {39}},\ \bibinfo {pages} {129}
+  (\bibinfo {year} {2007})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Coates}(1959)}]{Coates1959}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {C.~L.}\ \bibnamefont
+  {Coates}},\ }\href {https://doi.org/10.1109/TCT.1959.1086537} {\bibfield
+  {journal} {\bibinfo  {journal} {IRE Transactions on Circuit Theory}\ }\textbf
+  {\bibinfo {volume} {6}},\ \bibinfo {pages} {170} (\bibinfo {year}
+  {1959})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Chen}(1976)}]{Chen1976}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {W.-K.}\ \bibnamefont
+  {Chen}},\ }\href@noop {} {\emph {\bibinfo {title} {Applied Graph Theory:
+  Graphs and Electrical Networks}}},\ \bibinfo {edition} {2nd}\ ed.\ (\bibinfo
+  {publisher} {North-Holland},\ \bibinfo {address} {Amsterdam},\ \bibinfo
+  {year} {1976})\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Tarjan}(1972)}]{Tarjan1972}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.~E.}\ \bibnamefont
+  {Tarjan}},\ }\href {https://doi.org/10.1137/0201010} {\bibfield  {journal}
+  {\bibinfo  {journal} {SIAM Journal on Computing}\ }\textbf {\bibinfo {volume}
+  {1}},\ \bibinfo {pages} {146} (\bibinfo {year} {1972})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Johnson}(1975)}]{Johnson1975}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {D.~B.}\ \bibnamefont
+  {Johnson}},\ }\href {https://doi.org/10.1137/0204007} {\bibfield  {journal}
+  {\bibinfo  {journal} {SIAM Journal on Computing}\ }\textbf {\bibinfo {volume}
+  {4}},\ \bibinfo {pages} {77} (\bibinfo {year} {1975})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Cheng}\ \emph {et~al.}(2003)\citenamefont {Cheng},
+  \citenamefont {Cheng}, \citenamefont {Shih}, \citenamefont {Chen},
+  \citenamefont {Wang},\ and\ \citenamefont {Chen}}]{Cheng2003}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {T.-H.}\ \bibnamefont
+  {Cheng}}, \bibinfo {author} {\bibfnamefont {P.-Y.}\ \bibnamefont {Cheng}},
+  \bibinfo {author} {\bibfnamefont {N.-L.}\ \bibnamefont {Shih}}, \bibinfo
+  {author} {\bibfnamefont {I.-B.}\ \bibnamefont {Chen}}, \bibinfo {author}
+  {\bibfnamefont {D.~L.}\ \bibnamefont {Wang}},\ and\ \bibinfo {author}
+  {\bibfnamefont {J.-J.}\ \bibnamefont {Chen}},\ }\href
+  {https://doi.org/10.1016/j.jacc.2003.06.010} {\bibfield  {journal} {\bibinfo
+  {journal} {Journal of the American College of Cardiology}\ }\textbf {\bibinfo
+  {volume} {42}},\ \bibinfo {pages} {1845} (\bibinfo {year}
+  {2003})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Sano}\ \emph {et~al.}(2001)\citenamefont {Sano},
+  \citenamefont {Fukuda}, \citenamefont {Sato}, \citenamefont {Kawaguchi},
+  \citenamefont {Suematsu}, \citenamefont {Matsuda}, \citenamefont {Koyasu},
+  \citenamefont {Matsui}, \citenamefont {Yamauchi-Takihara}, \citenamefont
+  {Harada}, \citenamefont {Saito},\ and\ \citenamefont {Ogawa}}]{Sano2001}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
+  {Sano}}, \bibinfo {author} {\bibfnamefont {K.}~\bibnamefont {Fukuda}},
+  \bibinfo {author} {\bibfnamefont {T.}~\bibnamefont {Sato}}, \bibinfo {author}
+  {\bibfnamefont {H.}~\bibnamefont {Kawaguchi}}, \bibinfo {author}
+  {\bibfnamefont {M.}~\bibnamefont {Suematsu}}, \bibinfo {author}
+  {\bibfnamefont {S.}~\bibnamefont {Matsuda}}, \bibinfo {author} {\bibfnamefont
+  {S.}~\bibnamefont {Koyasu}}, \bibinfo {author} {\bibfnamefont
+  {H.}~\bibnamefont {Matsui}}, \bibinfo {author} {\bibfnamefont
+  {K.}~\bibnamefont {Yamauchi-Takihara}}, \bibinfo {author} {\bibfnamefont
+  {M.}~\bibnamefont {Harada}}, \bibinfo {author} {\bibfnamefont
+  {Y.}~\bibnamefont {Saito}},\ and\ \bibinfo {author} {\bibfnamefont
+  {S.}~\bibnamefont {Ogawa}},\ }\href {https://doi.org/10.1161/hh2001.098873}
+  {\bibfield  {journal} {\bibinfo  {journal} {Circulation Research}\ }\textbf
+  {\bibinfo {volume} {89}},\ \bibinfo {pages} {661} (\bibinfo {year}
+  {2001})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Rosenkranz}(2004)}]{Rosenkranz2004}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.}~\bibnamefont
+  {Rosenkranz}},\ }\href {https://doi.org/10.1016/j.cardiores.2004.04.030}
+  {\bibfield  {journal} {\bibinfo  {journal} {Cardiovascular Research}\
+  }\textbf {\bibinfo {volume} {63}},\ \bibinfo {pages} {423} (\bibinfo {year}
+  {2004})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Yu}\ and\ \citenamefont
+  {Stamenkovic}(2000)}]{Yu2000}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Q.}~\bibnamefont
+  {Yu}}\ and\ \bibinfo {author} {\bibfnamefont {I.}~\bibnamefont
+  {Stamenkovic}},\ }\href {https://doi.org/10.1063/1.1349893} {\bibfield
+  {journal} {\bibinfo  {journal} {Genes \& Development}\ }\textbf {\bibinfo
+  {volume} {14}},\ \bibinfo {pages} {163} (\bibinfo {year} {2000})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Stawowy}\ \emph {et~al.}(2004)\citenamefont
+  {Stawowy}, \citenamefont {Margeta}, \citenamefont {Kallisch}, \citenamefont
+  {Seidah}, \citenamefont {Chr{\'e}tien}, \citenamefont {Fleck},\ and\
+  \citenamefont {Graf}}]{Etoh2004}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {P.}~\bibnamefont
+  {Stawowy}}, \bibinfo {author} {\bibfnamefont {C.}~\bibnamefont {Margeta}},
+  \bibinfo {author} {\bibfnamefont {H.}~\bibnamefont {Kallisch}}, \bibinfo
+  {author} {\bibfnamefont {N.~G.}\ \bibnamefont {Seidah}}, \bibinfo {author}
+  {\bibfnamefont {M.}~\bibnamefont {Chr{\'e}tien}}, \bibinfo {author}
+  {\bibfnamefont {E.}~\bibnamefont {Fleck}},\ and\ \bibinfo {author}
+  {\bibfnamefont {K.}~\bibnamefont {Graf}},\ }\href
+  {https://doi.org/10.1016/j.cardiores.2004.03.010} {\bibfield  {journal}
+  {\bibinfo  {journal} {Cardiovascular Research}\ }\textbf {\bibinfo {volume}
+  {63}},\ \bibinfo {pages} {87} (\bibinfo {year} {2004})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Ma}\ \emph {et~al.}(2017)\citenamefont {Ma},
+  \citenamefont {Iyer}, \citenamefont {Jung}, \citenamefont {Czubryt},\ and\
+  \citenamefont {Lindsey}}]{Ma2017}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Y.}~\bibnamefont
+  {Ma}}, \bibinfo {author} {\bibfnamefont {R.~P.}\ \bibnamefont {Iyer}},
+  \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Jung}}, \bibinfo {author}
+  {\bibfnamefont {M.~P.}\ \bibnamefont {Czubryt}},\ and\ \bibinfo {author}
+  {\bibfnamefont {M.~L.}\ \bibnamefont {Lindsey}},\ }\href
+  {https://doi.org/10.1016/j.tips.2017.03.001} {\bibfield  {journal} {\bibinfo
+  {journal} {Trends in Pharmacological Sciences}\ }\textbf {\bibinfo {volume}
+  {38}},\ \bibinfo {pages} {448} (\bibinfo {year} {2017})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Zhou}\ \emph {et~al.}(2025)\citenamefont {Zhou},
+  \citenamefont {Zhang}, \citenamefont {Zhang}, \citenamefont {Gong},
+  \citenamefont {Zhang}, \citenamefont {Xu}, \citenamefont {Wilson-Smith},\
+  and\ \citenamefont {Chen}}]{Zhou2025}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Y.}~\bibnamefont
+  {Zhou}}, \bibinfo {author} {\bibfnamefont {L.}~\bibnamefont {Zhang}},
+  \bibinfo {author} {\bibfnamefont {W.}~\bibnamefont {Zhang}}, \bibinfo
+  {author} {\bibfnamefont {Q.}~\bibnamefont {Gong}}, \bibinfo {author}
+  {\bibfnamefont {Z.}~\bibnamefont {Zhang}}, \bibinfo {author} {\bibfnamefont
+  {N.}~\bibnamefont {Xu}}, \bibinfo {author} {\bibfnamefont {A.~R.}\
+  \bibnamefont {Wilson-Smith}},\ and\ \bibinfo {author} {\bibfnamefont
+  {N.}~\bibnamefont {Chen}},\ }\href {https://doi.org/10.21037/jtd-2025-1088}
+  {\bibfield  {journal} {\bibinfo  {journal} {Journal of Thoracic Disease}\
+  }\textbf {\bibinfo {volume} {17}},\ \bibinfo {pages} {4249} (\bibinfo {year}
+  {2025})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Asllani}\ \emph {et~al.}(2018)\citenamefont
+  {Asllani}, \citenamefont {Lambiotte},\ and\ \citenamefont
+  {Carletti}}]{Asllani2018}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
+  {Asllani}}, \bibinfo {author} {\bibfnamefont {R.}~\bibnamefont {Lambiotte}},\
+  and\ \bibinfo {author} {\bibfnamefont {T.}~\bibnamefont {Carletti}},\ }\href
+  {https://doi.org/10.1126/sciadv.aau9403} {\bibfield  {journal} {\bibinfo
+  {journal} {Science Advances}\ }\textbf {\bibinfo {volume} {4}},\ \bibinfo
+  {pages} {eaau9403} (\bibinfo {year} {2018})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Nicolaou}\ \emph {et~al.}(2020)\citenamefont
+  {Nicolaou}, \citenamefont {Nishikawa}, \citenamefont {Nicholson},
+  \citenamefont {Green},\ and\ \citenamefont {Motter}}]{Nicolaou2020}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Z.~G.}\ \bibnamefont
+  {Nicolaou}}, \bibinfo {author} {\bibfnamefont {T.}~\bibnamefont {Nishikawa}},
+  \bibinfo {author} {\bibfnamefont {S.~B.}\ \bibnamefont {Nicholson}}, \bibinfo
+  {author} {\bibfnamefont {J.~R.}\ \bibnamefont {Green}},\ and\ \bibinfo
+  {author} {\bibfnamefont {A.~E.}\ \bibnamefont {Motter}},\ }\href
+  {https://doi.org/10.1103/PhysRevResearch.2.043059} {\bibfield  {journal}
+  {\bibinfo  {journal} {Physical Review Research}\ }\textbf {\bibinfo {volume}
+  {2}},\ \bibinfo {pages} {043059} (\bibinfo {year} {2020})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Duan}\ \emph {et~al.}(2022)\citenamefont {Duan},
+  \citenamefont {Nishikawa}, \citenamefont {Eroglu},\ and\ \citenamefont
+  {Motter}}]{Duan2022}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {C.}~\bibnamefont
+  {Duan}}, \bibinfo {author} {\bibfnamefont {T.}~\bibnamefont {Nishikawa}},
+  \bibinfo {author} {\bibfnamefont {D.}~\bibnamefont {Eroglu}},\ and\ \bibinfo
+  {author} {\bibfnamefont {A.~E.}\ \bibnamefont {Motter}},\ }\href
+  {https://doi.org/10.1126/sciadv.abm8310} {\bibfield  {journal} {\bibinfo
+  {journal} {Science Advances}\ }\textbf {\bibinfo {volume} {8}},\ \bibinfo
+  {pages} {eabm8310} (\bibinfo {year} {2022})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Mason}(1953)}]{Mason1953}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.~J.}\ \bibnamefont
+  {Mason}},\ }\href {https://doi.org/10.1109/JRPROC.1953.274449} {\bibfield
+  {journal} {\bibinfo  {journal} {Proceedings of the IRE}\ }\textbf {\bibinfo
+  {volume} {41}},\ \bibinfo {pages} {1144} (\bibinfo {year}
+  {1953})}\BibitemShut {NoStop}%
+\end{thebibliography}%

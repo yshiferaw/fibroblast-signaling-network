@@ -1,0 +1,9 @@
+threshold=0.001
+breadth: TGFB, AngII, ET1, IL1, TNFa, TGFB1R, mechanical, AT1R, ETAR, PDGF
+lifetime: TGFB, ET1, IL1, AngII, IL6, mechanical, TNFa, PDGF, NE, Forskolin
+threshold=0.002
+breadth: TGFB, ET1, AngII, IL1, TNFa, mechanical, PDGF, TGFB1R, ETAR, AT1R
+lifetime: ET1, TGFB, IL1, AngII, IL6, mechanical, TNFa, PDGF, NE, Forskolin
+threshold=0.004
+breadth: TGFB, AngII, ET1, IL1, mechanical, TNFa, PDGF, Forskolin, NE, NP
+lifetime: ET1, mechanical, AngII, TGFB, IL1, TNFa, PDGF, NE, Forskolin, NP

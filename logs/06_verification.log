@@ -1,0 +1,63 @@
+{
+  "python": "3.14.6",
+  "numpy": "2.5.2",
+  "scipy": "1.18.0",
+  "matplotlib": "3.11.1",
+  "checks": {
+    "eight_figures": true,
+    "pulse_amplitude": true,
+    "pulse_duration": true,
+    "deviation_threshold": true,
+    "minimum_response_duration": true,
+    "minimum_cascade_responders": true,
+    "linearized_screen_time": true,
+    "leading_eigenvalue_real": true,
+    "numerical_abscissa": true,
+    "fixed_point_residual": true,
+    "linear_response_norms": true,
+    "all_91_sources": true,
+    "source_order": true,
+    "breadth_primary": true,
+    "persistence_primary": true,
+    "breadth_A_0p05": true,
+    "persistence_A_0p05": true,
+    "breadth_A_0p10": true,
+    "persistence_A_0p10": true,
+    "breadth_A_0p20": true,
+    "persistence_A_0p20": true,
+    "2487_cycles": true,
+    "cycle_sum_reconstruction": true
+  },
+  "figure_comparisons": {
+    "spectra.png": {
+      "same_shape": true,
+      "identical_pixels": true
+    },
+    "ranked_signed_links_combined_Tij.png": {
+      "same_shape": true,
+      "identical_pixels": true
+    },
+    "nox_ros_cycle_contributions.png": {
+      "same_shape": true,
+      "identical_pixels": true
+    },
+    "tgfb_tgfb1r_cycle_contributions.png": {
+      "same_shape": true,
+      "identical_pixels": true
+    },
+    "top20_abs_Tij_cycle_localization.png": {
+      "same_shape": true,
+      "identical_pixels": true
+    },
+    "perturbation_examples.png": {
+      "same_shape": true,
+      "identical_pixels": true
+    },
+    "transient_cascade_rankings_comparison_revised_v1.png": {
+      "same_shape": true,
+      "identical_pixels": true
+    }
+  },
+  "all_checks_passed": true,
+  "simple_cycles": 2487
+}

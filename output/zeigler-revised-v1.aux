@@ -1,0 +1,122 @@
+\relax 
+\providecommand\hyper@newdestlabel[2]{}
+\providecommand\HyField@AuxAddToFields[1]{}
+\providecommand\HyField@AuxAddToCoFields[2]{}
+\newlabel{FirstPage}{{}{1}{}{section*.1}{}}
+\@writefile{toc}{\contentsline {title}{Stability and Dynamics of the Cardiac Fibroblast Signaling Network}{1}{section*.2}\protected@file@percent }
+\citation{PorterTurner2009,Frangogiannis2019}
+\@writefile{toc}{\contentsline {abstract}{Abstract}{2}{section*.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {I}Introduction}{2}{section*.3}\protected@file@percent }
+\citation{Zeigler2016}
+\citation{Thomas1994,Soule2006,FeliuWiuf2015}
+\citation{Kraeutler2010,Clark2025}
+\@writefile{toc}{\contentsline {section}{\numberline {II}Model and Theory}{4}{section*.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {A}The Zeigler signaling network}{4}{section*.5}\protected@file@percent }
+\newlabel{eq:netflux}{{1}{4}{}{equation.1}{}}
+\citation{Zeigler2016}
+\citation{NetfluxRepo}
+\@writefile{toc}{\contentsline {subsection}{\numberline {B}The Jacobian of the network}{5}{section*.6}\protected@file@percent }
+\newlabel{eq:modalexpansion}{{5}{6}{}{equation.5}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {C}Computing the Jacobian at the steady state}{6}{section*.7}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {D}The leading eigenvalue determines the stability of the network}{6}{section*.8}\protected@file@percent }
+\citation{restrepo2006characterizing}
+\citation{Trefethen1993,FarrellIoannou1996,NeubertCaswell1997,Schmid2007}
+\newlabel{eq:linksum}{{8}{7}{}{equation.8}{}}
+\newlabel{eq:Tij}{{11}{7}{}{equation.11}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {E}Transient response and non-normality}{8}{section*.9}\protected@file@percent }
+\newlabel{sec:nonnormalmethods}{{II\,E}{8}{}{section*.9}{}}
+\newlabel{eq:instantaneousgrowth}{{12}{8}{}{equation.12}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {III}Results}{8}{section*.10}\protected@file@percent }
+\newlabel{sec:results}{{III}{8}{}{section*.10}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {A}The leading eigenmode controls stability of the steady state}{8}{section*.11}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces Jacobian spectrum at the stable steady state reached from the standard initial condition. Black points are the nonleading eigenvalues. The red point is the leading eigenvalue $\lambda _1=-0.0995\ \mathrm  {h}^{-1}$, which is closest to the imaginary axis and therefore gives the slowest-decaying mode.}}{9}{figure.1}\protected@file@percent }
+\newlabel{fig:spectrum}{{1}{9}{Jacobian spectrum at the stable steady state reached from the standard initial condition. Black points are the nonleading eigenvalues. The red point is the leading eigenvalue $\lambda _1=-0.0995\ \mathrm {h}^{-1}$, which is closest to the imaginary axis and therefore gives the slowest-decaying mode}{figure.1}{}}
+\citation{Coates1959,Chen1976}
+\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces Largest signed off-diagonal link contributions $T_{ij}$ on a common scale, shown in units of $10^{-4}$. The figure shows the top 15 destabilizing links and the top 6 stabilizing links. Destabilizing links with $T_{ij}>0$ are shown first, with red bars extending to the right. Stabilizing links with $T_{ij}<0$ are shown below them, with blue bars extending to the left.}}{10}{figure.2}\protected@file@percent }
+\newlabel{fig:signedlinks}{{2}{10}{Largest signed off-diagonal link contributions $T_{ij}$ on a common scale, shown in units of $10^{-4}$. The figure shows the top 15 destabilizing links and the top 6 stabilizing links. Destabilizing links with $T_{ij}>0$ are shown first, with red bars extending to the right. Stabilizing links with $T_{ij}<0$ are shown below them, with blue bars extending to the left}{figure.2}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {3}{\ignorespaces Network view of the top signed link contributions. The highlighted links are selected from the $T_{ij}$ ranking: the top 15 destabilizing links and the 6 strongest stabilizing links. Their colors and endpoint shapes indicate the local Jacobian sign at the fixed point. Purple arrows have $J_{ij}>0$, meaning that a small increase in species $j$ increases the rate of change of species $i$ (local activation). Teal links with flat ends have $J_{ij}<0$ and indicate local inhibition. Additional nonzero Jacobian links among the displayed nodes are shown in gray, with the same endpoint conventions. These colors describe activation and inhibition; the red and blue colors in Fig.~\ref {fig:signedlinks} describe destabilizing and stabilizing contributions through the sign of $T_{ij}$. An activating interaction can have either effect on stability, depending on its role in the feedback network. The drawing is arranged by signaling module to emphasize the feedback routes among the selected nodes.}}{11}{figure.3}\protected@file@percent }
+\newlabel{fig:keylinksnetwork}{{3}{11}{Network view of the top signed link contributions. The highlighted links are selected from the $T_{ij}$ ranking: the top 15 destabilizing links and the 6 strongest stabilizing links. Their colors and endpoint shapes indicate the local Jacobian sign at the fixed point. Purple arrows have $J_{ij}>0$, meaning that a small increase in species $j$ increases the rate of change of species $i$ (local activation). Teal links with flat ends have $J_{ij}<0$ and indicate local inhibition. Additional nonzero Jacobian links among the displayed nodes are shown in gray, with the same endpoint conventions. These colors describe activation and inhibition; the red and blue colors in Fig.~\ref {fig:signedlinks} describe destabilizing and stabilizing contributions through the sign of $T_{ij}$. An activating interaction can have either effect on stability, depending on its role in the feedback network. The drawing is arranged by signaling module to emphasize the feedback routes among the selected nodes}{figure.3}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {B}Cycle decomposition of the leading links}{11}{section*.12}\protected@file@percent }
+\newlabel{sec:noxroscycles}{{III\,B}{11}{}{section*.12}{}}
+\citation{Tarjan1972,Johnson1975}
+\newlabel{eq:Tijcycles}{{13}{12}{}{equation.13}{}}
+\newlabel{eq:cyclegain}{{14}{12}{}{equation.14}{}}
+\newlabel{eq:DCDelta}{{15}{12}{}{equation.15}{}}
+\newlabel{eq:c1cycle}{{16}{12}{}{equation.16}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {4}{\ignorespaces Largest simple-cycle contributions to $T_{\mathrm  {ROS},\mathrm  {NOX}}$ for the link $\mathrm  {NOX}\to \mathrm  {ROS}$. Bars show each cycle's signed contribution as a percentage of the total $T_{\mathrm  {ROS},\mathrm  {NOX}}$. Positive bars destabilize the steady state; negative bars stabilize it. The largest single cycle is the AngII/AT1R--NOX--ROS--p38--AGT feedback loop, contributing about 45 percent of the total.}}{13}{figure.4}\protected@file@percent }
+\newlabel{fig:noxroscycles}{{4}{13}{Largest simple-cycle contributions to $T_{\mathrm {ROS},\mathrm {NOX}}$ for the link $\mathrm {NOX}\to \mathrm {ROS}$. Bars show each cycle's signed contribution as a percentage of the total $T_{\mathrm {ROS},\mathrm {NOX}}$. Positive bars destabilize the steady state; negative bars stabilize it. The largest single cycle is the AngII/AT1R--NOX--ROS--p38--AGT feedback loop, contributing about 45 percent of the total}{figure.4}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {5}{\ignorespaces Largest simple-cycle contributions to $T_{\mathrm  {TGFB1R},\mathrm  {TGFB}}$ for the link $\mathrm  {TGFB}\to \mathrm  {TGFB1R}$. Bars show each cycle's signed contribution as a percentage of the total $T_{\mathrm  {TGFB1R},\mathrm  {TGFB}}$. In contrast to $\mathrm  {NOX}\to \mathrm  {ROS}$, this link is not dominated by one cycle; several positive cycles make comparable contributions.}}{14}{figure.5}\protected@file@percent }
+\newlabel{fig:tgfbcycles}{{5}{14}{Largest simple-cycle contributions to $T_{\mathrm {TGFB1R},\mathrm {TGFB}}$ for the link $\mathrm {TGFB}\to \mathrm {TGFB1R}$. Bars show each cycle's signed contribution as a percentage of the total $T_{\mathrm {TGFB1R},\mathrm {TGFB}}$. In contrast to $\mathrm {NOX}\to \mathrm {ROS}$, this link is not dominated by one cycle; several positive cycles make comparable contributions}{figure.5}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {C}The dominant negative-feedback links}{14}{section*.13}\protected@file@percent }
+\newlabel{sec:negativelinks}{{III\,C}{14}{}{section*.13}{}}
+\newlabel{eq:timpbranch}{{17}{15}{}{equation.17}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {D}The strongest links localize to four positive-feedback cycle families}{15}{section*.14}\protected@file@percent }
+\newlabel{sec:cyclefamilies}{{III\,D}{15}{}{section*.14}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {I}{\ignorespaces Dominant cycle families associated with the 20 largest $|T_{ij}|$ links. The first two families account for 14 of the 20 links. Link counts refer to assignment by the largest $|A(C)|$ contribution for each link; the listed cycle is a representative of its family and is not required to contain every assigned link.}}{16}{table.1}\protected@file@percent }
+\newlabel{tab:cyclefamilies}{{I}{16}{Dominant cycle families associated with the 20 largest $|T_{ij}|$ links. The first two families account for 14 of the 20 links. Link counts refer to assignment by the largest $|A(C)|$ contribution for each link; the listed cycle is a representative of its family and is not required to contain every assigned link}{table.1}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {6}{\ignorespaces The 20 largest links ranked by $|T_{ij}|$, colored by the dominant cycle family associated with each link. Each link is assigned to the simple cycle crossing that link with the largest $|A(C)|$. Dominant cycles with at least 75 percent node-set overlap are grouped into the same family. The 20 strongest links localize to four positive-feedback cycle families rather than spreading across the full network.}}{17}{figure.6}\protected@file@percent }
+\newlabel{fig:cyclefamilies}{{6}{17}{The 20 largest links ranked by $|T_{ij}|$, colored by the dominant cycle family associated with each link. Each link is assigned to the simple cycle crossing that link with the largest $|A(C)|$. Dominant cycles with at least 75 percent node-set overlap are grouped into the same family. The 20 strongest links localize to four positive-feedback cycle families rather than spreading across the full network}{figure.6}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {E}Transient cascades near the stable steady state}{18}{section*.15}\protected@file@percent }
+\newlabel{sec:perturbationresponse}{{III\,E}{18}{}{section*.15}{}}
+\newlabel{eq:bolus}{{18}{18}{}{equation.18}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {7}{\ignorespaces Full nonlinear response to a short TGFB pulse over five hours. A current of amplitude $A=0.10$ was applied to TGFB for the first $0.20$ hours, and the gray interval in (A) marks the pulse. (A) Deviations from the stable steady state. The downstream NOX, ROS, p38, JNK, and NFKB responses rise after the pulse is turned off and subsequently decay. (B) Projection of the same trajectory onto the NOX--ROS deviation plane, for which the origin is the stable fixed point. The red curve makes a large excursion after the TGFB pulse is turned off at $0.20$ hours before returning toward the origin; arrowheads indicate its direction.}}{19}{figure.7}\protected@file@percent }
+\newlabel{fig:pulseexamples}{{7}{19}{Full nonlinear response to a short TGFB pulse over five hours. A current of amplitude $A=0.10$ was applied to TGFB for the first $0.20$ hours, and the gray interval in (A) marks the pulse. (A) Deviations from the stable steady state. The downstream NOX, ROS, p38, JNK, and NFKB responses rise after the pulse is turned off and subsequently decay. (B) Projection of the same trajectory onto the NOX--ROS deviation plane, for which the origin is the stable fixed point. The red curve makes a large excursion after the TGFB pulse is turned off at $0.20$ hours before returning toward the origin; arrowheads indicate its direction}{figure.7}{}}
+\citation{Zeigler2016}
+\newlabel{eq:linearizedpulse}{{19}{20}{}{equation.19}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {8}{\ignorespaces Comparison of full nonlinear and linearized one-node transient responses. The fifteen species with the longest nonlinear cascade durations are displayed in descending duration from top to bottom in all panels; ties are resolved by the integrated number of downstream responders over time. The first ten are not an importance cutoff, and the additional five reveal responses beyond that group. (A) The number of post-pulse downstream responders in the full nonlinear model. (B) The duration of the multicomponent transient cascade in the full nonlinear model. (C) The deviation norm measured 0.5 hours after an instantaneous unit coordinate perturbation at $t=0$ in the linearized model, with unforced evolution thereafter; the vertical line marks the unit initial norm. The nonlinear and linearized measures have distinct units and perturbation protocols, but their shared leading species show that linearized transient amplification captures the source selectivity of the full nonlinear response.}}{21}{figure.8}\protected@file@percent }
+\newlabel{fig:transientrankingcomparison}{{8}{21}{Comparison of full nonlinear and linearized one-node transient responses. The fifteen species with the longest nonlinear cascade durations are displayed in descending duration from top to bottom in all panels; ties are resolved by the integrated number of downstream responders over time. The first ten are not an importance cutoff, and the additional five reveal responses beyond that group. (A) The number of post-pulse downstream responders in the full nonlinear model. (B) The duration of the multicomponent transient cascade in the full nonlinear model. (C) The deviation norm measured 0.5 hours after an instantaneous unit coordinate perturbation at $t=0$ in the linearized model, with unforced evolution thereafter; the vertical line marks the unit initial norm. The nonlinear and linearized measures have distinct units and perturbation protocols, but their shared leading species show that linearized transient amplification captures the source selectivity of the full nonlinear response}{figure.8}{}}
+\citation{Cheng2003,Sano2001,Rosenkranz2004,Frangogiannis2019,Yu2000,Etoh2004,Ma2017,Zhou2025}
+\@writefile{toc}{\contentsline {section}{\numberline {IV}Discussion}{22}{section*.16}\protected@file@percent }
+\newlabel{sec:discussion}{{IV}{22}{}{section*.16}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {A}Stability is organized by feedback cycles}{22}{section*.17}\protected@file@percent }
+\citation{Zeigler2016}
+\@writefile{toc}{\contentsline {subsection}{\numberline {B}Comparison with node knockdown and network topology}{23}{section*.18}\protected@file@percent }
+\citation{NeubertCaswell1997,Asllani2018,Nicolaou2020,Duan2022}
+\citation{Frangogiannis2019}
+\@writefile{toc}{\contentsline {subsection}{\numberline {C}Transient amplification near the stable fixed point}{24}{section*.19}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {D}Relaxation and feedback play distinct roles}{25}{section*.20}\protected@file@percent }
+\citation{Asllani2018,Duan2022}
+\citation{Clark2025}
+\@writefile{toc}{\contentsline {subsection}{\numberline {E}General applicability to signaling networks}{26}{section*.21}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {}Funding}{26}{section*.22}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {}Data Availability Statement}{27}{section*.23}\protected@file@percent }
+\@writefile{toc}{\appendix }
+\@writefile{toc}{\contentsline {section}{\numberline {A}Derivation of the Link-Cycle Decomposition}{27}{section*.24}\protected@file@percent }
+\newlabel{app:cycledecomp}{{A}{27}{}{section*.24}{}}
+\citation{Coates1959,Chen1976}
+\citation{Mason1953,Chen1976}
+\bibdata{zeigler-revised-v1Notes,zeigler-references}
+\bibcite{PorterTurner2009}{{1}{2009}{{Porter\ and\ Turner}}{{}}}
+\bibcite{Frangogiannis2019}{{2}{2019}{{Frangogiannis}}{{}}}
+\bibcite{Zeigler2016}{{3}{2016}{{Zeigler\ \emph  {et~al.}}}{{Zeigler, Richardson, Holmes,\ and\ Saucerman}}}
+\bibcite{Thomas1994}{{4}{1994}{{Thomas}}{{}}}
+\bibcite{Soule2006}{{5}{2006}{{Soul{\'e}}}{{}}}
+\bibcite{FeliuWiuf2015}{{6}{2015}{{Feliu\ and\ Wiuf}}{{}}}
+\bibcite{Kraeutler2010}{{7}{2010}{{Kraeutler\ \emph  {et~al.}}}{{Kraeutler, Soltis,\ and\ Saucerman}}}
+\bibcite{Clark2025}{{8}{2025}{{Clark\ \emph  {et~al.}}}{{Clark, Chowkwale, Paap, Dang,\ and\ Saucerman}}}
+\bibcite{NetfluxRepo}{{9}{2026}{{{Saucerman Lab}}}{{}}}
+\bibcite{restrepo2006characterizing}{{10}{2006}{{Restrepo\ \emph  {et~al.}}}{{Restrepo, Ott,\ and\ Hunt}}}
+\bibcite{Trefethen1993}{{11}{1993}{{Trefethen\ \emph  {et~al.}}}{{Trefethen, Trefethen, Reddy,\ and\ Driscoll}}}
+\bibcite{FarrellIoannou1996}{{12}{1996}{{Farrell\ and\ Ioannou}}{{}}}
+\bibcite{NeubertCaswell1997}{{13}{1997}{{Neubert\ and\ Caswell}}{{}}}
+\bibcite{Schmid2007}{{14}{2007}{{Schmid}}{{}}}
+\bibcite{Coates1959}{{15}{1959}{{Coates}}{{}}}
+\bibcite{Chen1976}{{16}{1976}{{Chen}}{{}}}
+\bibcite{Tarjan1972}{{17}{1972}{{Tarjan}}{{}}}
+\bibcite{Johnson1975}{{18}{1975}{{Johnson}}{{}}}
+\bibcite{Cheng2003}{{19}{2003}{{Cheng\ \emph  {et~al.}}}{{Cheng, Cheng, Shih, Chen, Wang,\ and\ Chen}}}
+\bibcite{Sano2001}{{20}{2001}{{Sano\ \emph  {et~al.}}}{{Sano, Fukuda, Sato, Kawaguchi, Suematsu, Matsuda, Koyasu, Matsui, Yamauchi-Takihara, Harada, Saito,\ and\ Ogawa}}}
+\bibcite{Rosenkranz2004}{{21}{2004}{{Rosenkranz}}{{}}}
+\bibcite{Yu2000}{{22}{2000}{{Yu\ and\ Stamenkovic}}{{}}}
+\@writefile{toc}{\contentsline {section}{\numberline {}References}{29}{section*.25}\protected@file@percent }
+\bibcite{Etoh2004}{{23}{2004}{{Stawowy\ \emph  {et~al.}}}{{Stawowy, Margeta, Kallisch, Seidah, Chr{\'e}tien, Fleck,\ and\ Graf}}}
+\bibcite{Ma2017}{{24}{2017}{{Ma\ \emph  {et~al.}}}{{Ma, Iyer, Jung, Czubryt,\ and\ Lindsey}}}
+\bibcite{Zhou2025}{{25}{2025}{{Zhou\ \emph  {et~al.}}}{{Zhou, Zhang, Zhang, Gong, Zhang, Xu, Wilson-Smith,\ and\ Chen}}}
+\bibcite{Asllani2018}{{26}{2018}{{Asllani\ \emph  {et~al.}}}{{Asllani, Lambiotte,\ and\ Carletti}}}
+\bibcite{Nicolaou2020}{{27}{2020}{{Nicolaou\ \emph  {et~al.}}}{{Nicolaou, Nishikawa, Nicholson, Green,\ and\ Motter}}}
+\bibcite{Duan2022}{{28}{2022}{{Duan\ \emph  {et~al.}}}{{Duan, Nishikawa, Eroglu,\ and\ Motter}}}
+\bibcite{Mason1953}{{29}{1953}{{Mason}}{{}}}
+\bibstyle{apsrev4-2}
+\newlabel{LastBibItem}{{29}{30}{}{section*.25}{}}
+\newlabel{LastPage}{{}{30}{}{}{}}
+\gdef \@abspage@last{30}

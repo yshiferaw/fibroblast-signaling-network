@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying manuscript and the original Zeigler et al. (2016) model."
+type: software
+title: "Stability and Dynamics of the Cardiac Fibroblast Signaling Network: revised manuscript reproducibility package"
+version: "revised-v1-local"
+authors:
+  - family-names: Moeini
+    given-names: Helia
+  - family-names: Saucerman
+    given-names: Jeffrey J.
+  - family-names: Shiferaw
+    given-names: Yohannes
